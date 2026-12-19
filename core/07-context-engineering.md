@@ -1,0 +1,2 @@
+# Context Engineering
+Fuente de verdad versionada: objetivos, requisitos, ADR, arquitectura, contratos, pruebas, operaciones y propietarios. Distinguir CONFIRMED, ASSUMED, UNKNOWN y CONFLICT. No borrar ADR aceptados: sustituir por nuevos. No acumular archivos innecesarios ni datos sensibles. Contrato: project_id, revision, requirements_refs, accepted_adr_refs, module_contract_refs, risk_tier, owner, open_questions. Ante contradicción crítica, no aprobar diseño incompatible.

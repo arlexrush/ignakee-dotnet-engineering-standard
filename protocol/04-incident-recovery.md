@@ -1,0 +1,2 @@
+# INES-REC-001 | Escalamiento
+Estados de tarea COMPLETED, PARTIALLY_COMPLETED, BLOCKED, NOT_VERIFIED; verificación independiente VERIFIED, FAILED, NOT_RUN, INCONCLUSIVE. Incidentes: TEST_UNAVAILABLE, ARCH_CONFLICT, SECURITY_FINDING, REQ_AMBIGUOUS, DEPENDENCY_UNAVAILABLE, TASK_INCOMPLETE, DECISION_INVALID, PERMISSION_DENIED, CONTEXT_MISSING. Severidad S1-S4. Detectar → contener → registrar → recuperación segura/reintentos acotados → escalar → handoff → renovar contexto y pruebas. No cambiar ADR vigente silenciosamente ni inventar éxito.

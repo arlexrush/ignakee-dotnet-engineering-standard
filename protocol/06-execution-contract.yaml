@@ -1,0 +1,7 @@
+protocol_version: 0.4-draft
+core_version: 0.4-draft
+adapter: example
+task: {id: example, risk: T2}
+context: {state: READY, evidence: []}
+authorization: {action: edit-code, environment: development, status: CONDITIONAL, approval_ref: null}
+result: {state: NOT_VERIFIED, verification: NOT_RUN, artifacts: [], next_safe_step: review}

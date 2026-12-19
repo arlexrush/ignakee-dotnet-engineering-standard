@@ -1,0 +1,2 @@
+# Política de fallos y recuperación
+Registrar incidente, severidad, impacto, evidencia, propietario y recuperación. Contener problemas críticos sin cambios improvisados. Mantener historia de ADR y registrar decisión sustituta. Reanudar tras causa resuelta, permisos, contexto actualizado y nuevas pruebas. Contrato: incident_id, project_id, severity, category, detected_at, revision_ref, evidence_refs, owner, recovery_conditions, state.

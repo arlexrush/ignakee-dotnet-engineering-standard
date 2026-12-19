@@ -1,0 +1,15 @@
+schema_version: ines.evidence.v1-draft
+evidence_id: example
+kind: test
+subject_ref: example-task
+source_system: CI
+source_record_ref: '<ref>'
+recorded_at: '<UTC ISO-8601>'
+actor_ref: example
+policy_versions: 0.4-draft
+resource_ref: example
+action: test.run
+result: NOT_RUN
+content_digest: null
+classification: internal
+retention_policy_ref: null

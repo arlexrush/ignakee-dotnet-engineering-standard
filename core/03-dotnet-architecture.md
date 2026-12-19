@@ -1,0 +1,2 @@
+# Arquitectura .NET
+Preferir monolito modular cuando satisfaga necesidades. Definir módulos, contratos, propiedad de datos y dependencias. Evitar ciclos, acceso directo a internals y patrones sin justificación. APIs compatibles y versionadas cuando proceda. EF Core: migraciones, índices, transacciones, concurrencia, N+1. Mensajería: idempotencia/reintentos/outbox cuando sea necesario. Multitenencia: autorización por tenant y recurso en servidor. Decisiones significativas requieren ADR.

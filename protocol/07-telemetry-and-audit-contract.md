@@ -1,0 +1,2 @@
+# Protocolo de telemetría y auditoría
+Aplicar Core 11 y 12. Capturar decisiones de permiso, acciones significativas, gates, pruebas, incidentes y entrega con correlación y evidencia cuando la superficie lo permita. Ausencias se marcan NOT_VERIFIED; nunca se inventa telemetría. Deshabilitar exportación de prompts, archivos privados y secretos por defecto. No dar permisos productivos al colector o agente sin aprobación y control técnico.

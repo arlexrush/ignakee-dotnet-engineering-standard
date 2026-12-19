@@ -1,0 +1,16 @@
+schema_version: ines.telemetry.v1-draft
+event_id: example
+event_type: gate.result
+occurred_at: '<UTC ISO-8601>'
+project_id: example
+task_id: example
+actor_kind: agent
+provider_adapter: example
+policy_version: 0.4-draft
+environment: development
+risk_tier: T1
+revision_ref: '<commit>'
+action: test.execution
+outcome: NOT_RUN
+evidence_refs: []
+source: example
