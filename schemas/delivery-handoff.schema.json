@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ines:0.7:delivery-handoff",
+  "type": "object",
+  "properties": {
+    "edition": {
+      "const": "0.7.0-review"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "work_state": {
+      "enum": [
+        "NOT_STARTED",
+        "IN_PROGRESS",
+        "IMPLEMENTED",
+        "PARTIAL",
+        "BLOCKED",
+        "CANCELLED"
+      ]
+    },
+    "verification_state": {
+      "enum": [
+        "VERIFIED",
+        "FAILED",
+        "NOT_RUN",
+        "INCONCLUSIVE"
+      ]
+    },
+    "delivery_state": {
+      "enum": [
+        "COMPLETED",
+        "PARTIALLY_COMPLETED",
+        "BLOCKED",
+        "NOT_VERIFIED"
+      ]
+    },
+    "acceptance_complete": {
+      "type": "boolean"
+    },
+    "mandatory_checks_complete": {
+      "type": "boolean"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "criteria_status": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "NOT_RUN",
+              "INCONCLUSIVE"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "criterion_id",
+          "result",
+          "evidence_refs"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "risk_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "incident_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "next_safe_step": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "edition",
+    "project_id",
+    "subject_ref",
+    "revision",
+    "environment",
+    "task_id",
+    "work_state",
+    "verification_state",
+    "delivery_state",
+    "acceptance_complete",
+    "mandatory_checks_complete",
+    "artifacts",
+    "criteria_status",
+    "risk_refs",
+    "incident_refs",
+    "next_safe_step"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "delivery_state": {
+            "const": "COMPLETED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "work_state": {
+            "const": "IMPLEMENTED"
+          },
+          "verification_state": {
+            "const": "VERIFIED"
+          },
+          "acceptance_complete": {
+            "const": true
+          },
+          "mandatory_checks_complete": {
+            "const": true
+          },
+          "criteria_status": {
+            "items": {
+              "properties": {
+                "result": {
+                  "const": "PASS"
+                },
+                "evidence_refs": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

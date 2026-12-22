@@ -1,0 +1,9 @@
+Verificación local de publicación: 2026-12-22
+Edición 0.7.0-review; implementación 0.7.0-review.net10.1.
+SDK: 10.0.100
+Comprobación de escenarios adicionales de adopción y solución completa (tests originales en verification.txt).
+Passed!  - Failed:     0, Passed:    44, Skipped:     0, Total:    44, Duration: 7 s - INES.Conformance.Tests.dll (net10.0)
+Escenario sintético new-project: NOT_ASSESSED, exit 1
+Escenario sintético in-progress: PARTIALLY_COMPLIANT, exit 1
+Escenario sintético delivered: NON_COMPLIANT, exit 1
+Workflow GitHub Actions: definido; resultado remoto pendiente de ejecución.

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ines:0.7:telemetry",
+  "type": "object",
+  "properties": {
+    "edition": {
+      "const": "0.7.0-review"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": "0.7.0-review"
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "actor_kind": {
+      "enum": [
+        "human",
+        "agent",
+        "automation"
+      ]
+    },
+    "actor_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "adapter_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "trace_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "risk_tier": {
+      "enum": [
+        "T0",
+        "T1",
+        "T2",
+        "T3"
+      ]
+    },
+    "outcome": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "NOT_RUN",
+        "INCONCLUSIVE",
+        "BLOCKED",
+        "UNKNOWN"
+      ]
+    },
+    "stage": {
+      "enum": [
+        "OBSERVABLE",
+        "CAPTURED",
+        "EXPORTED",
+        "EVIDENCED"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "source_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "classification": {
+      "enum": [
+        "public",
+        "internal",
+        "restricted"
+      ]
+    }
+  },
+  "required": [
+    "edition",
+    "project_id",
+    "subject_ref",
+    "revision",
+    "environment",
+    "schema_version",
+    "event_id",
+    "event_type",
+    "occurred_at",
+    "task_id",
+    "action_id",
+    "actor_kind",
+    "actor_ref",
+    "adapter_ref",
+    "trace_id",
+    "risk_tier",
+    "outcome",
+    "stage",
+    "evidence_refs",
+    "source_system",
+    "limitations",
+    "classification"
+  ],
+  "additionalProperties": false
+}

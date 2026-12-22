@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ines:0.7:evidence",
+  "type": "object",
+  "properties": {
+    "edition": {
+      "const": "0.7.0-review"
+    },
+    "evidence_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "control_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "review_record",
+        "test_result",
+        "approval_record",
+        "deployment_record",
+        "incident_record",
+        "decision_record",
+        "other"
+      ]
+    },
+    "origin_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "inspected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "actor_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "inspector_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "enum": [
+        "E0",
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    "origin_checked": {
+      "type": "boolean"
+    },
+    "independence_checked": {
+      "type": "boolean"
+    },
+    "integrity_checked": {
+      "type": "boolean"
+    },
+    "result": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "NOT_RUN",
+        "INCONCLUSIVE"
+      ]
+    },
+    "classification": {
+      "enum": [
+        "public",
+        "internal",
+        "restricted"
+      ]
+    },
+    "retention_policy_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "content_digest": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "edition",
+    "evidence_id",
+    "control_id",
+    "project_id",
+    "subject_ref",
+    "revision",
+    "environment",
+    "kind",
+    "origin_ref",
+    "source_system",
+    "recorded_at",
+    "inspected_at",
+    "actor_ref",
+    "inspector_ref",
+    "level",
+    "origin_checked",
+    "independence_checked",
+    "integrity_checked",
+    "result",
+    "classification",
+    "retention_policy_ref",
+    "limitations",
+    "content_digest"
+  ],
+  "additionalProperties": false
+}

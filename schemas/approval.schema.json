@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ines:0.7:approval",
+  "type": "object",
+  "properties": {
+    "edition": {
+      "const": "0.7.0-review"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approval_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requester_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approver_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resource_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tenant_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scope_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "revoked": {
+      "type": "boolean"
+    },
+    "decision": {
+      "enum": [
+        "APPROVED",
+        "REJECTED"
+      ]
+    },
+    "approval_evidence_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "edition",
+    "project_id",
+    "subject_ref",
+    "revision",
+    "environment",
+    "approval_id",
+    "task_id",
+    "action_id",
+    "requester_ref",
+    "approver_ref",
+    "action",
+    "resource_ref",
+    "tenant_ref",
+    "scope_ref",
+    "approved_at",
+    "expires_at",
+    "revoked",
+    "decision",
+    "approval_evidence_ref"
+  ],
+  "additionalProperties": false
+}

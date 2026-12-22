@@ -1,0 +1,32 @@
+{
+  "edition": "0.7.0-review",
+  "project_id": "SYNTHETIC-NEW",
+  "subject_ref": "inventory-api-project",
+  "revision": "synthetic-new-rev-1",
+  "environment": "testing",
+  "risk_tier": "T1",
+  "actor_ref": "demo-executor",
+  "assessor_ref": "demo-reviewer",
+  "assessed_at": "2026-12-21T12:00:00Z",
+  "profiles_declared": [
+    "baseline",
+    "dotnet",
+    "web-api",
+    "data",
+    "delivery",
+    "agent"
+  ],
+  "profiles_detected": [
+    "baseline",
+    "dotnet",
+    "web-api",
+    "data",
+    "delivery",
+    "agent"
+  ],
+  "profile_inventory_ref": "synthetic/new/inventory",
+  "profile_inventory_reviewed": true,
+  "findings": [],
+  "evidence": [],
+  "exceptions": []
+}

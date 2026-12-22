@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ines:0.7:incident",
+  "type": "object",
+  "properties": {
+    "edition": {
+      "const": "0.7.0-review"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "incident_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "severity": {
+      "enum": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "work_state": {
+      "enum": [
+        "NOT_STARTED",
+        "IN_PROGRESS",
+        "IMPLEMENTED",
+        "PARTIAL",
+        "BLOCKED",
+        "CANCELLED"
+      ]
+    },
+    "verification_state": {
+      "enum": [
+        "VERIFIED",
+        "FAILED",
+        "NOT_RUN",
+        "INCONCLUSIVE"
+      ]
+    },
+    "delivery_state": {
+      "enum": [
+        "COMPLETED",
+        "PARTIALLY_COMPLETED",
+        "BLOCKED",
+        "NOT_VERIFIED"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "owner_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recovery_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "impact": {
+      "type": "string",
+      "minLength": 1
+    },
+    "next_safe_step": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "edition",
+    "project_id",
+    "subject_ref",
+    "revision",
+    "environment",
+    "incident_id",
+    "task_id",
+    "code",
+    "severity",
+    "work_state",
+    "verification_state",
+    "delivery_state",
+    "evidence_refs",
+    "owner_ref",
+    "recovery_conditions",
+    "impact",
+    "next_safe_step"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,3401 @@
+{
+  "edition": "0.7.0-review",
+  "controls": [
+    {
+      "control_id": "INES-ACP-001-C801",
+      "policy_id": "INES-ACP-001",
+      "source_path": "protocol/policies/INES-ACP-001-agent-permissions.md",
+      "requirement": "Cada acción significativa exige permiso efectivo comprobado antes de ejecutar; una capacidad no concede autorización.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "CRITICAL",
+      "exception_allowed": false,
+      "method": "mixed",
+      "evidence_required": [
+        "review_record",
+        "test_result"
+      ],
+      "acceptance": "Pruebas positivas y negativas; denegación técnica real y correlación con acción, recurso, entorno, identidad y revisión."
+    },
+    {
+      "control_id": "INES-ACP-001-C900",
+      "policy_id": "INES-ACP-001",
+      "source_path": "protocol/policies/INES-ACP-001-agent-permissions.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ACP-002-C201",
+      "policy_id": "INES-ACP-002",
+      "source_path": "protocol/policies/INES-ACP-002-context-acquisition.md",
+      "requirement": "El agente DEBE diferenciar: `Confirmado` (evidencia inspeccionada), `Supuesto` (hipótesis no verificada), `Desconocido` (dato sin verificar), `Conflicto` (fuentes incompatibles) y `No aplicable` (con justificación). No debe presentar inferencias como hechos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-ACP-002-C202",
+      "policy_id": "INES-ACP-002",
+      "source_path": "protocol/policies/INES-ACP-002-context-acquisition.md",
+      "requirement": "Antes de planificar una solución técnica definitiva o editar código, el agente DEBE producir un `Context Brief` proporcionado al riesgo con los siguientes campos:",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-ACP-002-C900",
+      "policy_id": "INES-ACP-002",
+      "source_path": "protocol/policies/INES-ACP-002-context-acquisition.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ACP-003-C801",
+      "policy_id": "INES-ACP-003",
+      "source_path": "protocol/policies/INES-ACP-003-effective-authorization.md",
+      "requirement": "El agente no puede reutilizar aprobaciones caducadas, revocadas o de otro recurso ni aprobarse a sí mismo.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "CRITICAL",
+      "exception_allowed": false,
+      "method": "mixed",
+      "evidence_required": [
+        "review_record",
+        "test_result"
+      ],
+      "acceptance": "Resultado DENY en casos de expiración, revocación, recurso distinto y autoaprobación."
+    },
+    {
+      "control_id": "INES-ACP-003-C900",
+      "policy_id": "INES-ACP-003",
+      "source_path": "protocol/policies/INES-ACP-003-effective-authorization.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ACP-004-C801",
+      "policy_id": "INES-ACP-004",
+      "source_path": "protocol/03-execution.md",
+      "requirement": "Una gate obligatoria omitida o fallida impide declarar entrega completada.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "CRITICAL",
+      "exception_allowed": false,
+      "method": "mixed",
+      "evidence_required": [
+        "review_record",
+        "test_result"
+      ],
+      "acceptance": "Casos PASS, FAIL, NOT_RUN e INCONCLUSIVE comprobados con resultados originarios; ninguna omisión se declara éxito."
+    },
+    {
+      "control_id": "INES-ACP-004-C900",
+      "policy_id": "INES-ACP-004",
+      "source_path": "protocol/03-execution.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ACP-005-C900",
+      "policy_id": "INES-ACP-005",
+      "source_path": "protocol/05-tool-use-and-reporting.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ACP-006-C900",
+      "policy_id": "INES-ACP-006",
+      "source_path": "protocol/07-telemetry-and-audit-contract.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ACP-007-C900",
+      "policy_id": "INES-ACP-007",
+      "source_path": "protocol/09-contracts.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ACP-008-C900",
+      "policy_id": "INES-ACP-008",
+      "source_path": "protocol/10-policy-compliance-and-planning.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ADP-001-C900",
+      "policy_id": "INES-ADP-001",
+      "source_path": "adapters/INES-ADP-001-contract.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-AI-001-C001",
+      "policy_id": "INES-AI-001",
+      "source_path": "core/ai/INES-AI-001-model-router.md",
+      "requirement": "DEBE router decide proveedor/modelo por capacidad, residencia de datos, latencia, coste, disponibilidad y política del tenant.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-001-C002",
+      "policy_id": "INES-AI-001",
+      "source_path": "core/ai/INES-AI-001-model-router.md",
+      "requirement": "DEBE separar selección del modelo de los casos de negocio y del MCP tool gateway.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-001-C003",
+      "policy_id": "INES-AI-001",
+      "source_path": "core/ai/INES-AI-001-model-router.md",
+      "requirement": "DEBE no permitir fallback a otro proveedor si viola consentimiento, residencia, clasificación o contrato de salida.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-001-C004",
+      "policy_id": "INES-AI-001",
+      "source_path": "core/ai/INES-AI-001-model-router.md",
+      "requirement": "DEBE normalizar metadatos de respuesta, consumo y errores sin borrar capacidades específicas necesarias.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-001-C900",
+      "policy_id": "INES-AI-001",
+      "source_path": "core/ai/INES-AI-001-model-router.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-AI-002-C001",
+      "policy_id": "INES-AI-002",
+      "source_path": "core/ai/INES-AI-002-ai-services.md",
+      "requirement": "DEBE ofrecer extracción estructurada, clasificación, embeddings, recuperación, generación y evaluación mediante contratos de capacidad.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-002-C002",
+      "policy_id": "INES-AI-002",
+      "source_path": "core/ai/INES-AI-002-ai-services.md",
+      "requirement": "DEBE los módulos de negocio conservan sus prompts/reglas de negocio; la capa AI Services comparte solo mecanismos transversales reales.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-002-C003",
+      "policy_id": "INES-AI-002",
+      "source_path": "core/ai/INES-AI-002-ai-services.md",
+      "requirement": "DEBE validar esquemas y salidas del modelo antes de persistir o ejecutar efectos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-002-C004",
+      "policy_id": "INES-AI-002",
+      "source_path": "core/ai/INES-AI-002-ai-services.md",
+      "requirement": "DEBE separar ejecución de herramientas MCP del servicio de inferencia y requerir autorización independiente.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-002-C900",
+      "policy_id": "INES-AI-002",
+      "source_path": "core/ai/INES-AI-002-ai-services.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-AI-003-C001",
+      "policy_id": "INES-AI-003",
+      "source_path": "core/ai/INES-AI-003-ai-governance-evaluation.md",
+      "requirement": "DEBE clasificar datos antes de enviarlos a modelos externos; registrar consentimiento, retención y proveedores autorizados.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-003-C002",
+      "policy_id": "INES-AI-003",
+      "source_path": "core/ai/INES-AI-003-ai-governance-evaluation.md",
+      "requirement": "DEBE definir datasets de evaluación representativos, métricas por caso de uso y pruebas de regresión de prompts/modelos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-003-C003",
+      "policy_id": "INES-AI-003",
+      "source_path": "core/ai/INES-AI-003-ai-governance-evaluation.md",
+      "requirement": "DEBE versionar prompts, modelos, herramientas y esquemas; no comparar proveedores con muestras no equivalentes.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-003-C004",
+      "policy_id": "INES-AI-003",
+      "source_path": "core/ai/INES-AI-003-ai-governance-evaluation.md",
+      "requirement": "DEBE limitar costes por tenant/tarea, timeouts, herramientas, llamadas y escalamiento a humano en decisiones sensibles.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-AI-003-C900",
+      "policy_id": "INES-AI-003",
+      "source_path": "core/ai/INES-AI-003-ai-governance-evaluation.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "ai"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-API-001-C001",
+      "policy_id": "INES-API-001",
+      "source_path": "core/api/INES-API-001-api-design.md",
+      "requirement": "DEBE contrato HTTP documentado mediante OpenAPI cuando haya consumidores; diseñar recursos y operaciones coherentes.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-001-C002",
+      "policy_id": "INES-API-001",
+      "source_path": "core/api/INES-API-001-api-design.md",
+      "requirement": "DEBE usar métodos HTTP, códigos de estado y Problem Details de forma consistente según convenciones aprobadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-001-C003",
+      "policy_id": "INES-API-001",
+      "source_path": "core/api/INES-API-001-api-design.md",
+      "requirement": "DEBE definir validación, paginación, filtros, idempotencia, límites de carga y correlación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-001-C004",
+      "policy_id": "INES-API-001",
+      "source_path": "core/api/INES-API-001-api-design.md",
+      "requirement": "DEBE no exponer entidades de persistencia ni filtrar datos de otros tenants.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-001-C900",
+      "policy_id": "INES-API-001",
+      "source_path": "core/api/INES-API-001-api-design.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-API-002-C001",
+      "policy_id": "INES-API-002",
+      "source_path": "core/api/INES-API-002-endpoint-governance.md",
+      "requirement": "DEBE cada endpoint tiene dueño, contrato, permisos por operación y recurso, versionado y observabilidad.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-002-C002",
+      "policy_id": "INES-API-002",
+      "source_path": "core/api/INES-API-002-endpoint-governance.md",
+      "requirement": "DEBE separar rutas públicas, administrativas y internas; aplicar rate limits y cuotas por riesgo.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-002-C003",
+      "policy_id": "INES-API-002",
+      "source_path": "core/api/INES-API-002-endpoint-governance.md",
+      "requirement": "DEBE revisar BOLA/BFLA, propiedades sensibles, input validation, abuso y SSRF en operaciones externas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-002-C004",
+      "policy_id": "INES-API-002",
+      "source_path": "core/api/INES-API-002-endpoint-governance.md",
+      "requirement": "DEBE no considerar ocultación de botones frontend como autorización backend.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-002-C900",
+      "policy_id": "INES-API-002",
+      "source_path": "core/api/INES-API-002-endpoint-governance.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-API-003-C001",
+      "policy_id": "INES-API-003",
+      "source_path": "core/api/INES-API-003-versioning-compatibility.md",
+      "requirement": "DEBE definir estrategia por proyecto: ruta, cabecera o negociación; no versionar cada cambio compatible.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-003-C002",
+      "policy_id": "INES-API-003",
+      "source_path": "core/api/INES-API-003-versioning-compatibility.md",
+      "requirement": "DEBE documentar breaking changes, ventana de deprecación, consumidores afectados y plan de transición.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-003-C003",
+      "policy_id": "INES-API-003",
+      "source_path": "core/api/INES-API-003-versioning-compatibility.md",
+      "requirement": "DEBE verificar compatibilidad de esquemas, semántica, errores y eventos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-003-C004",
+      "policy_id": "INES-API-003",
+      "source_path": "core/api/INES-API-003-versioning-compatibility.md",
+      "requirement": "DEBE prohibir retirada unilateral de contratos utilizados sin aprobación y comunicación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-003-C900",
+      "policy_id": "INES-API-003",
+      "source_path": "core/api/INES-API-003-versioning-compatibility.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-API-004-C001",
+      "policy_id": "INES-API-004",
+      "source_path": "core/api/INES-API-004-testing-documentation.md",
+      "requirement": "DEBE combinar unit, integration, contract, security y E2E según riesgo; Postman es herramienta opcional.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-004-C002",
+      "policy_id": "INES-API-004",
+      "source_path": "core/api/INES-API-004-testing-documentation.md",
+      "requirement": "DEBE colecciones Postman deben usar variables de entorno sin secretos reales versionados.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-004-C003",
+      "policy_id": "INES-API-004",
+      "source_path": "core/api/INES-API-004-testing-documentation.md",
+      "requirement": "DEBE ejecutar checks en CI cuando sea viable; no sustituir tests de backend por una colección manual.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-004-C004",
+      "policy_id": "INES-API-004",
+      "source_path": "core/api/INES-API-004-testing-documentation.md",
+      "requirement": "DEBE publicar documentación OpenAPI coherente con artefacto desplegado y políticas de exposición.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-API-004-C900",
+      "policy_id": "INES-API-004",
+      "source_path": "core/api/INES-API-004-testing-documentation.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "web-api"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ARC-001-C900",
+      "policy_id": "INES-ARC-001",
+      "source_path": "core/03-dotnet-architecture.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ARC-002-C001",
+      "policy_id": "INES-ARC-002",
+      "source_path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "requirement": "DEBE partirse del problema, restricciones y requisitos no funcionales, no del nombre del patrón.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-002-C002",
+      "policy_id": "INES-ARC-002",
+      "source_path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "requirement": "DEBE evaluarse la solución más simple que satisface los requisitos, incluida la opción de no utilizar un patrón.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-002-C003",
+      "policy_id": "INES-ARC-002",
+      "source_path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "requirement": "DEBE documentarse el coste de complejidad, acoplamiento, rendimiento, consistencia y operación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-002-C004",
+      "policy_id": "INES-ARC-002",
+      "source_path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "requirement": "DEBE respetarse el ADR vigente, límites modulares, contratos, datos y autorización.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-002-C005",
+      "policy_id": "INES-ARC-002",
+      "source_path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "requirement": "DEBEN existir criterios observables y pruebas proporcionadas al riesgo para cualquier patrón adoptado.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-002-C006",
+      "policy_id": "INES-ARC-002",
+      "source_path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "requirement": "NO DEBE implementarse infraestructura genérica anticipando usos hipotéticos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-002-C900",
+      "policy_id": "INES-ARC-002",
+      "source_path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-ARC-003-C001",
+      "policy_id": "INES-ARC-003",
+      "source_path": "core/architecture/INES-ARC-003-domain-and-application.md",
+      "requirement": "DEBE definir bounded contexts y lenguaje ubicuo solo cuando el dominio lo justifique; no confundir entidades EF con agregados de negocio.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-003-C002",
+      "policy_id": "INES-ARC-003",
+      "source_path": "core/architecture/INES-ARC-003-domain-and-application.md",
+      "requirement": "DEBE ubicar invariantes en el componente propietario; preservar atomicidad y validar entradas en el límite del caso de uso.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-003-C003",
+      "policy_id": "INES-ARC-003",
+      "source_path": "core/architecture/INES-ARC-003-domain-and-application.md",
+      "requirement": "DEBE separar modelos de transporte, persistencia y dominio cuando sus ciclos de vida difieran.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-003-C004",
+      "policy_id": "INES-ARC-003",
+      "source_path": "core/architecture/INES-ARC-003-domain-and-application.md",
+      "requirement": "DEBE usar interfaces en fronteras que requieran sustitución o pruebas, no como decoración de cada clase.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-ARC-003-C900",
+      "policy_id": "INES-ARC-003",
+      "source_path": "core/architecture/INES-ARC-003-domain-and-application.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-AUD-001-C801",
+      "policy_id": "INES-AUD-001",
+      "source_path": "core/12-audit-compliance.md",
+      "requirement": "Las evidencias deben referir una fuente verificable, revisión y criterio; no se fabrican resultados.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "CRITICAL",
+      "exception_allowed": false,
+      "method": "mixed",
+      "evidence_required": [
+        "review_record",
+        "test_result"
+      ],
+      "acceptance": "Verificar vinculación, fuente independiente, revisión y un caso de evidencia ausente o incompatible."
+    },
+    {
+      "control_id": "INES-AUD-001-C900",
+      "policy_id": "INES-AUD-001",
+      "source_path": "core/12-audit-compliance.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-CNF-001-C900",
+      "policy_id": "INES-CNF-001",
+      "source_path": "conformance/INES-CNF-001-evaluation.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-CON-001-C001",
+      "policy_id": "INES-CON-001",
+      "source_path": "core/frontend/INES-CON-001-frontend-backend-contract.md",
+      "requirement": "DEBE mantener OpenAPI/esquemas como referencia verificable y actualizar consumidores en cambios contractuales.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-CON-001-C002",
+      "policy_id": "INES-CON-001",
+      "source_path": "core/frontend/INES-CON-001-frontend-backend-contract.md",
+      "requirement": "DEBE versionar formatos de error, identidad, expiración de sesión, paginación y tipos compartidos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-CON-001-C003",
+      "policy_id": "INES-CON-001",
+      "source_path": "core/frontend/INES-CON-001-frontend-backend-contract.md",
+      "requirement": "DEBE no duplicar validación de negocio como única autoridad en cliente; frontend mejora UX y backend protege reglas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-CON-001-C004",
+      "policy_id": "INES-CON-001",
+      "source_path": "core/frontend/INES-CON-001-frontend-backend-contract.md",
+      "requirement": "DEBE probar flujos completos y casos de error/autorización.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-CON-001-C900",
+      "policy_id": "INES-CON-001",
+      "source_path": "core/frontend/INES-CON-001-frontend-backend-contract.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-CORE-001-C900",
+      "policy_id": "INES-CORE-001",
+      "source_path": "core/01-principles.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-CORE-CTX-001-C201",
+      "policy_id": "INES-CORE-CTX-001",
+      "source_path": "core/07-context-engineering.md",
+      "requirement": "El proyecto DEBE disponer de fuentes de verdad identificables y versionadas: objetivos, requisitos, decisiones basadas en ADR, límites modulares, contratos y procedimientos de operación relevantes.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-CORE-CTX-001-C202",
+      "policy_id": "INES-CORE-CTX-001",
+      "source_path": "core/07-context-engineering.md",
+      "requirement": "El equipo DEBE distinguir hechos inspeccionados, suposiciones, contradicciones e información desconocida al diseñar cambios con impacto relevante.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-CORE-CTX-001-C900",
+      "policy_id": "INES-CORE-CTX-001",
+      "source_path": "core/07-context-engineering.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-DAT-001-C001",
+      "policy_id": "INES-DAT-001",
+      "source_path": "core/data/INES-DAT-001-database-architecture.md",
+      "requirement": "DEBE seleccionar relacional, documental, clave-valor o vectorial por consistencia, consulta, escala, retención y experiencia operativa.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DAT-001-C002",
+      "policy_id": "INES-DAT-001",
+      "source_path": "core/data/INES-DAT-001-database-architecture.md",
+      "requirement": "DEBE definir ownership de esquemas/tablas y política multitenant; autorización por recurso/tenant en servidor.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DAT-001-C003",
+      "policy_id": "INES-DAT-001",
+      "source_path": "core/data/INES-DAT-001-database-architecture.md",
+      "requirement": "DEBE versionar esquema, constraints, índices, backups, retención y estrategia de restauración.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DAT-001-C004",
+      "policy_id": "INES-DAT-001",
+      "source_path": "core/data/INES-DAT-001-database-architecture.md",
+      "requirement": "DEBE distinguir OLTP, búsqueda, analítica y vectores; no introducir múltiples motores sin necesidad medible.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DAT-001-C900",
+      "policy_id": "INES-DAT-001",
+      "source_path": "core/data/INES-DAT-001-database-architecture.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-DAT-002-C001",
+      "policy_id": "INES-DAT-002",
+      "source_path": "core/data/INES-DAT-002-persistence-orm.md",
+      "requirement": "DEBE elegir EF Core, Dapper o SQL directo según consultas y transacciones; evitar Repository genérico sin beneficio.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DAT-002-C002",
+      "policy_id": "INES-DAT-002",
+      "source_path": "core/data/INES-DAT-002-persistence-orm.md",
+      "requirement": "DEBE inspeccionar N+1, índices, tracking, concurrencia optimista y consultas SQL generadas cuando importe.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DAT-002-C003",
+      "policy_id": "INES-DAT-002",
+      "source_path": "core/data/INES-DAT-002-persistence-orm.md",
+      "requirement": "DEBE migraciones revisadas y ejecutadas mediante pipeline autorizado, separando preparación de aplicación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DAT-002-C004",
+      "policy_id": "INES-DAT-002",
+      "source_path": "core/data/INES-DAT-002-persistence-orm.md",
+      "requirement": "DEBE evaluar compatibilidad de versiones entre EF Core, proveedor y motor antes de actualizar.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DAT-002-C900",
+      "policy_id": "INES-DAT-002",
+      "source_path": "core/data/INES-DAT-002-persistence-orm.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "data"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-DEL-001-C001",
+      "policy_id": "INES-DEL-001",
+      "source_path": "core/delivery/INES-DEL-001-cicd.md",
+      "requirement": "DEBE pipeline: source checks, restore, build, unit/integration/architecture/security, package, publish, deploy, verify y audit.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DEL-001-C002",
+      "policy_id": "INES-DEL-001",
+      "source_path": "core/delivery/INES-DEL-001-cicd.md",
+      "requirement": "DEBE gitHub Actions o Azure Pipelines son adaptadores; permisos de runners, secretos y entornos requieren controles reales.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DEL-001-C003",
+      "policy_id": "INES-DEL-001",
+      "source_path": "core/delivery/INES-DEL-001-cicd.md",
+      "requirement": "DEBE checks requeridos deben demostrar ejecución y PASS, no tratar skipped como prueba exitosa.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DEL-001-C004",
+      "policy_id": "INES-DEL-001",
+      "source_path": "core/delivery/INES-DEL-001-cicd.md",
+      "requirement": "DEBE producción mediante pipeline protegido con aprobación humana cuando exige la política.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DEL-001-C900",
+      "policy_id": "INES-DEL-001",
+      "source_path": "core/delivery/INES-DEL-001-cicd.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-DEL-002-C001",
+      "policy_id": "INES-DEL-002",
+      "source_path": "core/delivery/INES-DEL-002-git-release-artifacts.md",
+      "requirement": "DEBE estrategia de ramas seleccionada por proyecto; feature/develop/staged/master es opción, no ley universal.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DEL-002-C002",
+      "policy_id": "INES-DEL-002",
+      "source_path": "core/delivery/INES-DEL-002-git-release-artifacts.md",
+      "requirement": "DEBE pR con alcance, riesgos, pruebas, ADR y revisión según T0-T3.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DEL-002-C003",
+      "policy_id": "INES-DEL-002",
+      "source_path": "core/delivery/INES-DEL-002-git-release-artifacts.md",
+      "requirement": "DEBE artefactos versionados y firmados/verificados según riesgo; promover mismo digest.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DEL-002-C004",
+      "policy_id": "INES-DEL-002",
+      "source_path": "core/delivery/INES-DEL-002-git-release-artifacts.md",
+      "requirement": "DEBE cambios de DB y feature flags requieren compatibilidad y estrategia de rollback.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-DEL-002-C900",
+      "policy_id": "INES-DEL-002",
+      "source_path": "core/delivery/INES-DEL-002-git-release-artifacts.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-DEP-001-C201",
+      "policy_id": "INES-DEP-001",
+      "source_path": "core/dependencies/INES-DEP-001-governance.md",
+      "requirement": "Toda dependencia nueva DEBE tener una necesidad técnica o de negocio justificada; evaluar primero capacidades del SDK, BCL y componentes existentes.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-DEP-001-C900",
+      "policy_id": "INES-DEP-001",
+      "source_path": "core/dependencies/INES-DEP-001-governance.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-FE-001-C001",
+      "policy_id": "INES-FE-001",
+      "source_path": "core/frontend/INES-FE-001-frontend-architecture.md",
+      "requirement": "DEBE separar lógica de presentación, estado, API clients, componentes y design system según escala real.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-FE-001-C002",
+      "policy_id": "INES-FE-001",
+      "source_path": "core/frontend/INES-FE-001-frontend-architecture.md",
+      "requirement": "DEBE seleccionar Blazor/Next.js por requisitos de renderizado, equipo, accesibilidad y operación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-FE-001-C003",
+      "policy_id": "INES-FE-001",
+      "source_path": "core/frontend/INES-FE-001-frontend-architecture.md",
+      "requirement": "DEBE evitar lógica de autorización como única barrera; backend valida cada recurso.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-FE-001-C004",
+      "policy_id": "INES-FE-001",
+      "source_path": "core/frontend/INES-FE-001-frontend-architecture.md",
+      "requirement": "DEBE contratos tipados cuando aporten valor y gestión consistente de errores y carga.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-FE-001-C900",
+      "policy_id": "INES-FE-001",
+      "source_path": "core/frontend/INES-FE-001-frontend-architecture.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-GOV-001-C801",
+      "policy_id": "INES-GOV-001",
+      "source_path": "core/governance/INES-GOV-001-profiles.md",
+      "requirement": "El perfil se determina por capacidades y riesgos reales; no se excluye el baseline ni un perfil aplicable sin justificar.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Inventario de capacidades, adopción, revisiones y justificaciones aprobadas."
+    },
+    {
+      "control_id": "INES-GOV-001-C900",
+      "policy_id": "INES-GOV-001",
+      "source_path": "core/governance/INES-GOV-001-profiles.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-GOV-002-C801",
+      "policy_id": "INES-GOV-002",
+      "source_path": "core/governance/INES-GOV-002-document-authority.md",
+      "requirement": "Usar una edición fijada y resolver conflictos de documentos antes de la acción dependiente.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Manifiesto y versión adoptada comprobados, conflictos y resolución registrada."
+    },
+    {
+      "control_id": "INES-GOV-002-C900",
+      "policy_id": "INES-GOV-002",
+      "source_path": "core/governance/INES-GOV-002-document-authority.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-GOV-003-C900",
+      "policy_id": "INES-GOV-003",
+      "source_path": "core/governance/INES-GOV-003-cross-cutting.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-GOV-004-C900",
+      "policy_id": "INES-GOV-004",
+      "source_path": "core/08-governance.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-LFC-001-C900",
+      "policy_id": "INES-LFC-001",
+      "source_path": "core/02-engineering-lifecycle.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-MCP-001-C201",
+      "policy_id": "INES-MCP-001",
+      "source_path": "core/mcp/INES-MCP-001-clients-servers.md",
+      "requirement": "Regla INES-MCP-001-R14: DEBE favorecerse un adaptador MCP delgado que delegue en casos de uso compartidos, sin duplicar invariantes, persistencia ni autorización de negocio. El proyecto MCP puede ser una librería integrada en un host API, sin necesidad de un microservicio independiente.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "mcp-client",
+        "mcp-server"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-MCP-001-C202",
+      "policy_id": "INES-MCP-001",
+      "source_path": "core/mcp/INES-MCP-001-clients-servers.md",
+      "requirement": "Regla INES-MCP-001-R15: DEBEN distinguirse (a) autenticación y protección del endpoint MCP, (b) autorización por tool/scope, (c) autorización de caso de uso por identidad, rol, recurso y tenant. Un endpoint protegido no demuestra por sí mismo que todas las tools estén autorizadas correctamente.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "mcp-client",
+        "mcp-server"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-MCP-001-C203",
+      "policy_id": "INES-MCP-001",
+      "source_path": "core/mcp/INES-MCP-001-clients-servers.md",
+      "requirement": "Regla INES-MCP-001-R16: los servidores MCP HTTP remotos DEBEN documentar y probar issuer, resource/audience, discovery, certificados, reverse proxies, hosts permitidos, HTTPS, CORS cuando aplique y almacenamiento/rotación de claves. La configuración debe ser explícita por entorno, sin valores secretos en repositorio.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "mcp-client",
+        "mcp-server"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-MCP-001-C204",
+      "policy_id": "INES-MCP-001",
+      "source_path": "core/mcp/INES-MCP-001-clients-servers.md",
+      "requirement": "Regla INES-MCP-001-R17: DEBE mantenerse un inventario de tools con clasificación de efectos, parámetros, validaciones, contrato de resultado, scopes, propiedad y casos de error. Para escrituras, evaluar idempotencia y consentimiento según el riesgo. Las descripciones de herramientas ayudan al descubrimiento, pero no sustituyen validación server-side.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "mcp-client",
+        "mcp-server"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-MCP-001-C900",
+      "policy_id": "INES-MCP-001",
+      "source_path": "core/mcp/INES-MCP-001-clients-servers.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "mcp-client",
+        "mcp-server"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-MSG-001-C001",
+      "policy_id": "INES-MSG-001",
+      "source_path": "core/messaging/INES-MSG-001-brokers-and-events.md",
+      "requirement": "DEBE seleccionar broker según semántica de entrega, throughput, orden, retención, coste y operación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-MSG-001-C002",
+      "policy_id": "INES-MSG-001",
+      "source_path": "core/messaging/INES-MSG-001-brokers-and-events.md",
+      "requirement": "DEBE separar eventos de dominio internos, eventos de integración y comandos; no publicar todo evento interno.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-MSG-001-C003",
+      "policy_id": "INES-MSG-001",
+      "source_path": "core/messaging/INES-MSG-001-brokers-and-events.md",
+      "requirement": "DEBE versionar contratos, correlation ID, tenant scope, errores y políticas de retry/DLQ.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-MSG-001-C004",
+      "policy_id": "INES-MSG-001",
+      "source_path": "core/messaging/INES-MSG-001-brokers-and-events.md",
+      "requirement": "DEBE consumidores deben tolerar duplicados si el transporte no garantiza exactamente una ejecución.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-MSG-001-C900",
+      "policy_id": "INES-MSG-001",
+      "source_path": "core/messaging/INES-MSG-001-brokers-and-events.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-MSG-002-C001",
+      "policy_id": "INES-MSG-002",
+      "source_path": "core/messaging/INES-MSG-002-distributed-consistency.md",
+      "requirement": "DEBE evaluar transacción local antes de Saga; documentar límites de consistencia y ventanas de eventual consistency.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-MSG-002-C002",
+      "policy_id": "INES-MSG-002",
+      "source_path": "core/messaging/INES-MSG-002-distributed-consistency.md",
+      "requirement": "DEBE outbox cuando persistencia y publicación deben ser fiables sin transacción distribuida; Inbox/idempotencia según consumidor.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-MSG-002-C003",
+      "policy_id": "INES-MSG-002",
+      "source_path": "core/messaging/INES-MSG-002-distributed-consistency.md",
+      "requirement": "DEBE definir compensaciones de Saga y reconocer operaciones irreversibles.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-MSG-002-C004",
+      "policy_id": "INES-MSG-002",
+      "source_path": "core/messaging/INES-MSG-002-distributed-consistency.md",
+      "requirement": "DEBE reintentos con backoff, límites y deduplicación; no repetir pagos o efectos externos sin idempotencia.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-MSG-002-C900",
+      "policy_id": "INES-MSG-002",
+      "source_path": "core/messaging/INES-MSG-002-distributed-consistency.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "messaging"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-OBS-001-C201",
+      "policy_id": "INES-OBS-001",
+      "source_path": "core/11-observability-telemetry.md",
+      "requirement": "Cada aplicación/proyecto DEBE especificar señales realmente requeridas y destino/configuración, según riesgos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-OBS-001-C202",
+      "policy_id": "INES-OBS-001",
+      "source_path": "core/11-observability-telemetry.md",
+      "requirement": "Cada adaptador DEBE mapear eventos posibles, indicar `SUPPORTED`, `PARTIAL`, `UNSUPPORTED` o `NOT_VERIFIED`, y no inventar acciones invisibles.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-OBS-001-C801",
+      "policy_id": "INES-OBS-001",
+      "source_path": "core/11-observability-telemetry.md",
+      "requirement": "No confundir evento observable, capturado, exportado o evidenciado ni inferir campos invisibles.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "review_record",
+        "test_result"
+      ],
+      "acceptance": "Mapeo de capacidades con pruebas de campos ausentes, correlación y privacidad."
+    },
+    {
+      "control_id": "INES-OBS-001-C900",
+      "policy_id": "INES-OBS-001",
+      "source_path": "core/11-observability-telemetry.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLN-001-C900",
+      "policy_id": "INES-PLN-001",
+      "source_path": "core/planning/INES-PLN-001-solution-planning.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLN-002-C900",
+      "policy_id": "INES-PLN-002",
+      "source_path": "core/planning/INES-PLN-002-backlog-and-traceability.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLN-003-C900",
+      "policy_id": "INES-PLN-003",
+      "source_path": "core/planning/INES-PLN-003-scope-estimation-roadmap.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLN-007-C900",
+      "policy_id": "INES-PLN-007",
+      "source_path": "core/planning/INES-PLN-007-version-control-workflow.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLT-001-C001",
+      "policy_id": "INES-PLT-001",
+      "source_path": "core/platform/INES-PLT-001-containerization.md",
+      "requirement": "DEBE imágenes base soportadas y fijadas por digest cuando la cadena de suministro lo requiera.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "container"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-001-C002",
+      "policy_id": "INES-PLT-001",
+      "source_path": "core/platform/INES-PLT-001-containerization.md",
+      "requirement": "DEBE build multi-stage, usuario no root si compatible, filesystem mínimo y sin secretos en layers.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "container"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-001-C003",
+      "policy_id": "INES-PLT-001",
+      "source_path": "core/platform/INES-PLT-001-containerization.md",
+      "requirement": "DEBE probes, signals, recursos, logging, SBOM/escaneo según riesgo.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "container"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-001-C004",
+      "policy_id": "INES-PLT-001",
+      "source_path": "core/platform/INES-PLT-001-containerization.md",
+      "requirement": "DEBE separar imagen de configuración y promover mismo digest entre entornos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "container"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-001-C900",
+      "policy_id": "INES-PLT-001",
+      "source_path": "core/platform/INES-PLT-001-containerization.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "container"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLT-002-C001",
+      "policy_id": "INES-PLT-002",
+      "source_path": "core/platform/INES-PLT-002-orchestration-aspire-compose.md",
+      "requirement": "DEBE seleccionar Compose, Aspire, Kubernetes o PaaS por requisitos operativos, no por moda.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "orchestration"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-002-C002",
+      "policy_id": "INES-PLT-002",
+      "source_path": "core/platform/INES-PLT-002-orchestration-aspire-compose.md",
+      "requirement": "DEBE aspire AppHost sirve para modelar y facilitar desarrollo; validar mecanismo real de despliegue por destino.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "orchestration"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-002-C003",
+      "policy_id": "INES-PLT-002",
+      "source_path": "core/platform/INES-PLT-002-orchestration-aspire-compose.md",
+      "requirement": "DEBE compose en VM es opción si RTO/RPO, escala y operación lo permiten.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "orchestration"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-002-C004",
+      "policy_id": "INES-PLT-002",
+      "source_path": "core/platform/INES-PLT-002-orchestration-aspire-compose.md",
+      "requirement": "DEBE documentar dependencias, networking, readiness, volúmenes, configuración y recuperación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "orchestration"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-002-C900",
+      "policy_id": "INES-PLT-002",
+      "source_path": "core/platform/INES-PLT-002-orchestration-aspire-compose.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "orchestration"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLT-003-C001",
+      "policy_id": "INES-PLT-003",
+      "source_path": "core/platform/INES-PLT-003-environments.md",
+      "requirement": "DEBE distinguir ramas feature/develop/staged/master de entornos local/preview/development/testing/staging/production.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-003-C002",
+      "policy_id": "INES-PLT-003",
+      "source_path": "core/platform/INES-PLT-003-environments.md",
+      "requirement": "DEBE datos, secretos, redes y permisos aislados por entorno; nombres no garantizan aislamiento.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-003-C003",
+      "policy_id": "INES-PLT-003",
+      "source_path": "core/platform/INES-PLT-003-environments.md",
+      "requirement": "DEBE preview environments efímeros sin credenciales productivas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-003-C004",
+      "policy_id": "INES-PLT-003",
+      "source_path": "core/platform/INES-PLT-003-environments.md",
+      "requirement": "DEBE promover artefactos inmutables verificados en vez de reconstruir por entorno cuando sea viable.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-003-C900",
+      "policy_id": "INES-PLT-003",
+      "source_path": "core/platform/INES-PLT-003-environments.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLT-004-C001",
+      "policy_id": "INES-PLT-004",
+      "source_path": "core/platform/INES-PLT-004-cloud-deployment.md",
+      "requirement": "DEBE evaluar PaaS, VM, contenedores y Kubernetes gestionado en Azure/AWS/GCP/Hetzner por coste, residencia, RTO/RPO y operación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-004-C002",
+      "policy_id": "INES-PLT-004",
+      "source_path": "core/platform/INES-PLT-004-cloud-deployment.md",
+      "requirement": "DEBE definir red, TLS, firewall, DNS, backups, logging, despliegue y rollback.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-004-C003",
+      "policy_id": "INES-PLT-004",
+      "source_path": "core/platform/INES-PLT-004-cloud-deployment.md",
+      "requirement": "DEBE no asumir servicios gestionados equivalentes entre proveedores.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-004-C004",
+      "policy_id": "INES-PLT-004",
+      "source_path": "core/platform/INES-PLT-004-cloud-deployment.md",
+      "requirement": "DEBE la migración de proveedor requiere ADR, inventario de dependencias y plan de salida.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-004-C900",
+      "policy_id": "INES-PLT-004",
+      "source_path": "core/platform/INES-PLT-004-cloud-deployment.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "delivery"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLT-005-C001",
+      "policy_id": "INES-PLT-005",
+      "source_path": "core/platform/INES-PLT-005-infrastructure-as-code.md",
+      "requirement": "DEBE versionar cambios de infraestructura y revisar plan antes de aplicar.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "iac"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-005-C002",
+      "policy_id": "INES-PLT-005",
+      "source_path": "core/platform/INES-PLT-005-infrastructure-as-code.md",
+      "requirement": "DEBE proteger estado, credenciales, módulos externos y permisos de runners.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "iac"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-005-C003",
+      "policy_id": "INES-PLT-005",
+      "source_path": "core/platform/INES-PLT-005-infrastructure-as-code.md",
+      "requirement": "DEBE separar plan y apply en entornos críticos; no destruir recursos sin aprobación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "iac"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-005-C004",
+      "policy_id": "INES-PLT-005",
+      "source_path": "core/platform/INES-PLT-005-infrastructure-as-code.md",
+      "requirement": "DEBE detectar drift y definir rollback/recuperación.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "iac"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-005-C900",
+      "policy_id": "INES-PLT-005",
+      "source_path": "core/platform/INES-PLT-005-infrastructure-as-code.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "iac"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-PLT-006-C001",
+      "policy_id": "INES-PLT-006",
+      "source_path": "core/platform/INES-PLT-006-kubernetes.md",
+      "requirement": "DEBE justificar Kubernetes por escala, resiliencia, despliegue o gobernanza antes de adoptarlo.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "kubernetes"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-006-C002",
+      "policy_id": "INES-PLT-006",
+      "source_path": "core/platform/INES-PLT-006-kubernetes.md",
+      "requirement": "DEBE definir Deployment/StatefulSet/Job según carga, Services/Gateway, storage y política de red.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "kubernetes"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-006-C003",
+      "policy_id": "INES-PLT-006",
+      "source_path": "core/platform/INES-PLT-006-kubernetes.md",
+      "requirement": "DEBE rBAC mínimo, ServiceAccounts, Pod Security Standards, Secrets externos cuando proceda, requests/limits y probes.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "kubernetes"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-006-C004",
+      "policy_id": "INES-PLT-006",
+      "source_path": "core/platform/INES-PLT-006-kubernetes.md",
+      "requirement": "DEBE versionar Helm/Kustomize/manifests y evaluar GitOps o CI push con controles de promoción.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "kubernetes"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-006-C005",
+      "policy_id": "INES-PLT-006",
+      "source_path": "core/platform/INES-PLT-006-kubernetes.md",
+      "requirement": "DEBE revisar backups de estado y cluster, upgrades, coste y ownership de operaciones.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "kubernetes"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-PLT-006-C900",
+      "policy_id": "INES-PLT-006",
+      "source_path": "core/platform/INES-PLT-006-kubernetes.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "kubernetes"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-QA-001-C201",
+      "policy_id": "INES-QA-001",
+      "source_path": "core/quality/INES-QA-001-testing.md",
+      "requirement": "Toda función o corrección con comportamiento observable DEBE contar con evidencia de verificación adecuada al impacto. No todas las categorías de pruebas ni herramientas son obligatorias.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-QA-001-C202",
+      "policy_id": "INES-QA-001",
+      "source_path": "core/quality/INES-QA-001-testing.md",
+      "requirement": "La tabla no impone que todo T3 necesite automáticamente todas las herramientas o tipos: el riesgo y los NFR determinan la selección. SI se omite un tipo potencialmente relevante, DEBE documentarse el razonamiento.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-QA-001-C900",
+      "policy_id": "INES-QA-001",
+      "source_path": "core/quality/INES-QA-001-testing.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-REC-001-C801",
+      "policy_id": "INES-REC-001",
+      "source_path": "protocol/policies/INES-REC-001-failure-recovery.md",
+      "requirement": "La reanudación exige causa resuelta, autorización vigente si aplica, contexto actualizado y nuevas pruebas afectadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "review_record",
+        "test_result"
+      ],
+      "acceptance": "Caso bloqueado y recuperación con evidencias de la causa y gate."
+    },
+    {
+      "control_id": "INES-REC-001-C900",
+      "policy_id": "INES-REC-001",
+      "source_path": "protocol/policies/INES-REC-001-failure-recovery.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "agent"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-SEC-001-C801",
+      "policy_id": "INES-SEC-001",
+      "source_path": "core/05-security-operations.md",
+      "requirement": "La autorización de servidor debe comprobar recurso y tenant cuando aplique.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "CRITICAL",
+      "exception_allowed": false,
+      "method": "mixed",
+      "evidence_required": [
+        "review_record",
+        "test_result"
+      ],
+      "acceptance": "Pruebas de acceso autorizado y denegación cruzada cuando proceda."
+    },
+    {
+      "control_id": "INES-SEC-001-C900",
+      "policy_id": "INES-SEC-001",
+      "source_path": "core/05-security-operations.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-SEC-002-C001",
+      "policy_id": "INES-SEC-002",
+      "source_path": "core/security/INES-SEC-002-secrets.md",
+      "requirement": "DEBE secretos nunca en Git, imagen, prompt ni logs; referencias y gestores separados por entorno.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-SEC-002-C002",
+      "policy_id": "INES-SEC-002",
+      "source_path": "core/security/INES-SEC-002-secrets.md",
+      "requirement": "DEBE ciclo de vida: emitir, distribuir, utilizar, rotar, revocar y auditar; credenciales de corta duración si es posible.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-SEC-002-C003",
+      "policy_id": "INES-SEC-002",
+      "source_path": "core/security/INES-SEC-002-secrets.md",
+      "requirement": "DEBE cI debe usar identidades federadas o credenciales limitadas cuando proveedor lo permita.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-SEC-002-C004",
+      "policy_id": "INES-SEC-002",
+      "source_path": "core/security/INES-SEC-002-secrets.md",
+      "requirement": "DEBE rotación y respuesta ante exposición probadas; proteger archivos de estado IaC y backups.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-SEC-002-C801",
+      "policy_id": "INES-SEC-002",
+      "source_path": "core/security/INES-SEC-002-secrets.md",
+      "requirement": "No se exponen secretos reales en código, prompts, logs, reportes ni artefactos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "CRITICAL",
+      "exception_allowed": false,
+      "method": "mixed",
+      "evidence_required": [
+        "review_record",
+        "test_result"
+      ],
+      "acceptance": "Revisión del acceso efectivo y controles de prevención y detección pertinentes; resultados sin secretos."
+    },
+    {
+      "control_id": "INES-SEC-002-C900",
+      "policy_id": "INES-SEC-002",
+      "source_path": "core/security/INES-SEC-002-secrets.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-STD-001-C900",
+      "policy_id": "INES-STD-001",
+      "source_path": "architecture.md",
+      "requirement": "Revisión integral de la arquitectura de edición y las reglas de autoridad, compatibilidad, estados, riesgo y distribución.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas, decisión de adopción y evidencia de cada condición aplicable; no omitir restricciones ni incompatibilidades."
+    },
+    {
+      "control_id": "INES-TEC-001-C001",
+      "policy_id": "INES-TEC-001",
+      "source_path": "core/technology/INES-TEC-001-selection.md",
+      "requirement": "DEBE preferirse coherencia con el stack existente cuando la alternativa no aporte un beneficio verificable.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-001-C201",
+      "policy_id": "INES-TEC-001",
+      "source_path": "core/technology/INES-TEC-001-selection.md",
+      "requirement": "La elección DEBE basarse en requisitos funcionales y no funcionales, capacidades del equipo, mantenibilidad, seguridad, coste total, soporte, ecosistema, integración, despliegue y reversibilidad.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-TEC-001-C202",
+      "policy_id": "INES-TEC-001",
+      "source_path": "core/technology/INES-TEC-001-selection.md",
+      "requirement": "El uso de otro lenguaje DEBE justificar una frontera de integración y sus contratos (API, mensajes, ABI, FFI o archivos).",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-TEC-001-C203",
+      "policy_id": "INES-TEC-001",
+      "source_path": "core/technology/INES-TEC-001-selection.md",
+      "requirement": "Las decisiones T2/T3 DEBEN comparar alternativas, riesgos, migración, licencias, compatibilidad, herramientas y habilidades de mantenimiento.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-TEC-001-C204",
+      "policy_id": "INES-TEC-001",
+      "source_path": "core/technology/INES-TEC-001-selection.md",
+      "requirement": "Las versiones de lenguaje, runtime, SDK y framework DEBEN registrarse y mantenerse soportadas o contar con excepción temporal aprobada.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-TEC-001-C205",
+      "policy_id": "INES-TEC-001",
+      "source_path": "core/technology/INES-TEC-001-selection.md",
+      "requirement": "El agente NO DEBE cambiar de lenguaje, runtime o framework por preferencia propia ni reescribir componentes sin autorización.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-TEC-001-C206",
+      "policy_id": "INES-TEC-001",
+      "source_path": "core/technology/INES-TEC-001-selection.md",
+      "requirement": "El proyecto DEBE disponer de compilación, análisis estático, tests, seguridad de dependencias y CI adecuados a cada stack adoptado.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Verificar todas las condiciones expresadas en la cláusula y registrar resultados con evidencia original y alcance."
+    },
+    {
+      "control_id": "INES-TEC-001-C900",
+      "policy_id": "INES-TEC-001",
+      "source_path": "core/technology/INES-TEC-001-selection.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "baseline"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-TEC-002-C001",
+      "policy_id": "INES-TEC-002",
+      "source_path": "core/technology/INES-TEC-002-low-level-gpu.md",
+      "requirement": "DEBE exigir benchmark reproducible y perfil antes de añadir CUDA o Assembly.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "low-level"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-002-C002",
+      "policy_id": "INES-TEC-002",
+      "source_path": "core/technology/INES-TEC-002-low-level-gpu.md",
+      "requirement": "DEBE evaluar alternativas de alto nivel, intrinsics y librerías mantenidas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "low-level"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-002-C003",
+      "policy_id": "INES-TEC-002",
+      "source_path": "core/technology/INES-TEC-002-low-level-gpu.md",
+      "requirement": "DEBE cUDA: comprobar GPU, compute capability, toolkit, driver, contenedores y fallback CPU.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "low-level"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-002-C004",
+      "policy_id": "INES-TEC-002",
+      "source_path": "core/technology/INES-TEC-002-low-level-gpu.md",
+      "requirement": "DEBE assembly/FFI: documentar ABI, ownership de memoria, arquitectura, compilador y pruebas multiplataforma.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "low-level"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-002-C900",
+      "policy_id": "INES-TEC-002",
+      "source_path": "core/technology/INES-TEC-002-low-level-gpu.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "low-level"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-TEC-003-C001",
+      "policy_id": "INES-TEC-003",
+      "source_path": "core/technology/INES-TEC-003-scientific-computing.md",
+      "requirement": "DEBE seleccionar Wolfram/Mathematica, MATLAB/Simulink, Python, F# o bibliotecas .NET según cálculo simbólico/numérico y requisitos.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "scientific"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-003-C002",
+      "policy_id": "INES-TEC-003",
+      "source_path": "core/technology/INES-TEC-003-scientific-computing.md",
+      "requirement": "DEBE definir precisión, tolerancias, unidades, estabilidad, validación matemática y reproducibilidad.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "scientific"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-003-C003",
+      "policy_id": "INES-TEC-003",
+      "source_path": "core/technology/INES-TEC-003-scientific-computing.md",
+      "requirement": "DEBE aislar motores mediante Mathematical Services y adaptadores, sin lógica de negocio duplicada.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "scientific"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-003-C004",
+      "policy_id": "INES-TEC-003",
+      "source_path": "core/technology/INES-TEC-003-scientific-computing.md",
+      "requirement": "DEBE revisar licencias comerciales, ejecución en servidor, costes y dependencia de proveedor.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "scientific"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-TEC-003-C900",
+      "policy_id": "INES-TEC-003",
+      "source_path": "core/technology/INES-TEC-003-scientific-computing.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "scientific"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-UX-001-C001",
+      "policy_id": "INES-UX-001",
+      "source_path": "core/frontend/INES-UX-001-ux-accessibility.md",
+      "requirement": "DEBE diseñar recorridos completos y estados loading, empty, error, success y offline si aplica.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-UX-001-C002",
+      "policy_id": "INES-UX-001",
+      "source_path": "core/frontend/INES-UX-001-ux-accessibility.md",
+      "requirement": "DEBE definir accesibilidad con WCAG 2.2 AA como referencia de diseño, ajustada a obligaciones legales del proyecto.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-UX-001-C003",
+      "policy_id": "INES-UX-001",
+      "source_path": "core/frontend/INES-UX-001-ux-accessibility.md",
+      "requirement": "DEBE diseñar teclado, foco, contraste, mensajes de error, formularios y responsive desde el inicio.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-UX-001-C004",
+      "policy_id": "INES-UX-001",
+      "source_path": "core/frontend/INES-UX-001-ux-accessibility.md",
+      "requirement": "DEBE probar con usuarios representativos cuando el impacto lo justifique; no reducir UX a estética.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "El evaluador revisa el requisito completo, sus condiciones y su aplicación, y documenta evidencias originales y resultados observables."
+    },
+    {
+      "control_id": "INES-UX-001-C900",
+      "policy_id": "INES-UX-001",
+      "source_path": "core/frontend/INES-UX-001-ux-accessibility.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política, incluidas condiciones y referencias aplicables no atomizadas.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "frontend"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": false,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    }
+  ]
+}
