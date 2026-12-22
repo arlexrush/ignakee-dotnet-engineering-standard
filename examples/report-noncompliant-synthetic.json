@@ -1,0 +1,1764 @@
+{
+  "edition": "0.7.0-review",
+  "project_id": "SYNTHETIC-DEMO",
+  "subject_ref": "task-demo",
+  "revision": "synthetic-rev-1",
+  "environment": "testing",
+  "assessor_ref": "demo-reviewer",
+  "assessed_at": "2026-12-21T12:00:00Z",
+  "catalog_digest": "ae8248e4827abe4ba9d55df78e22238b36de927f6b66d489d6797a7e9e1f5b34",
+  "manifest_digest": "6a20b45c25a0e72ab4148be56d7a47e71a9c37360c7e4e0a778eb26d036f5fdf",
+  "profiles_effective": [
+    "agent",
+    "baseline"
+  ],
+  "status": "NON_COMPLIANT",
+  "documentary_eligible": false,
+  "scope_note": "Structured declarations only; external evidence authenticity, gate execution and actual enforcement are not verified by this evaluator.",
+  "controls": [
+    {
+      "control_id": "INES-ACP-001-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-001-C801-review_record",
+        "INES-ACP-001-C801-test_result"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-002-C201",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-002-C201-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-002-C202",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-002-C202-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-002-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-002-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-003-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-003-C801-review_record",
+        "INES-ACP-003-C801-test_result"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-003-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-003-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-004-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-004-C801-review_record",
+        "INES-ACP-004-C801-test_result"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-004-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-004-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-005-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-005-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-006-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-006-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-007-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-007-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ACP-008-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ACP-008-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ADP-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ADP-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-AI-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-002-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-002-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-002-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-002-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-002-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-003-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-003-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-003-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-003-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-AI-003-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-002-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-002-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-002-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-002-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-002-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-003-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-003-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-003-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-003-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-003-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-004-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-004-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-004-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-004-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-API-004-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-ARC-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-ARC-002-C001",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-002-C001-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-002-C002",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-002-C002-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-002-C003",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-002-C003-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-002-C004",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-002-C004-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-002-C005",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-002-C005-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-002-C006",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-002-C006-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-002-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-002-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-003-C001",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-003-C001-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-003-C002",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-003-C002-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-003-C003",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-003-C003-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-003-C004",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-003-C004-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-ARC-003-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-ARC-003-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-AUD-001-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-AUD-001-C801-review_record",
+        "INES-AUD-001-C801-test_result"
+      ]
+    },
+    {
+      "control_id": "INES-AUD-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-AUD-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-CNF-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-CNF-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-CON-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-CON-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-CON-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-CON-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-CON-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-CORE-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-CORE-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-CORE-CTX-001-C201",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-CORE-CTX-001-C201-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-CORE-CTX-001-C202",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-CORE-CTX-001-C202-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-CORE-CTX-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-CORE-CTX-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-DAT-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-002-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-002-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-002-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-002-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DAT-002-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-002-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-002-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-002-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-002-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEL-002-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DEP-001-C201",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-DEP-001-C201-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-DEP-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-DEP-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-FE-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-FE-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-FE-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-FE-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-FE-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-GOV-001-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-GOV-001-C801-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-GOV-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-GOV-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-GOV-002-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-GOV-002-C801-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-GOV-002-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-GOV-002-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-GOV-003-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-GOV-003-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-GOV-004-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-GOV-004-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-LFC-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-LFC-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-MCP-001-C201",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MCP-001-C202",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MCP-001-C203",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MCP-001-C204",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MCP-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-002-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-002-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-002-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-002-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-MSG-002-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-OBS-001-C201",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-OBS-001-C201-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-OBS-001-C202",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-OBS-001-C202-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-OBS-001-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-OBS-001-C801-review_record",
+        "INES-OBS-001-C801-test_result"
+      ]
+    },
+    {
+      "control_id": "INES-OBS-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-OBS-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-PLN-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-PLN-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-PLN-002-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-PLN-002-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-PLN-003-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-PLN-003-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-PLN-007-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-PLN-007-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-PLT-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-002-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-002-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-002-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-002-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-002-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-003-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-003-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-003-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-003-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-003-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-004-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-004-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-004-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-004-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-004-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-005-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-005-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-005-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-005-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-005-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-006-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-006-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-006-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-006-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-006-C005",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-PLT-006-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-QA-001-C201",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-QA-001-C201-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-QA-001-C202",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-QA-001-C202-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-QA-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-QA-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-REC-001-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-REC-001-C801-review_record",
+        "INES-REC-001-C801-test_result"
+      ]
+    },
+    {
+      "control_id": "INES-REC-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-REC-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-SEC-001-C801",
+      "status": "NON_COMPLIANT",
+      "reasons": [
+        "Confirmed failure in inspected evidence"
+      ],
+      "evidence_refs": [
+        "INES-SEC-001-C801-review_record",
+        "INES-SEC-001-C801-test_result"
+      ]
+    },
+    {
+      "control_id": "INES-SEC-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-SEC-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-SEC-002-C001",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-SEC-002-C001-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-SEC-002-C002",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-SEC-002-C002-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-SEC-002-C003",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-SEC-002-C003-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-SEC-002-C004",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-SEC-002-C004-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-SEC-002-C801",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-SEC-002-C801-review_record",
+        "INES-SEC-002-C801-test_result"
+      ]
+    },
+    {
+      "control_id": "INES-SEC-002-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-SEC-002-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-STD-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-STD-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-001-C001",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-TEC-001-C001-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-001-C201",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-TEC-001-C201-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-001-C202",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-TEC-001-C202-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-001-C203",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-TEC-001-C203-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-001-C204",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-TEC-001-C204-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-001-C205",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-TEC-001-C205-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-001-C206",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-TEC-001-C206-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-001-C900",
+      "status": "COMPLIANT",
+      "reasons": [
+        "Complete declaration with inspected evidence references"
+      ],
+      "evidence_refs": [
+        "INES-TEC-001-C900-review_record"
+      ]
+    },
+    {
+      "control_id": "INES-TEC-002-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-002-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-002-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-002-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-002-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-003-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-003-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-003-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-003-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-TEC-003-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-UX-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-UX-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-UX-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-UX-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-UX-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    }
+  ]
+}

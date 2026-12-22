@@ -1,0 +1,34 @@
+{
+  "edition": "0.7.0-review",
+  "profiles": {
+    "baseline": "Obligatorio para todo proyecto",
+    "agent": "Agentes con herramientas",
+    "dotnet": "Aplicación .NET",
+    "web-api": "API HTTP",
+    "frontend": "Interfaces y contratos UI/API",
+    "data": "Persistencia",
+    "messaging": "Mensajería",
+    "ai": "Servicios/modelos IA",
+    "mcp-client": "Cliente MCP",
+    "mcp-server": "Servidor MCP",
+    "container": "Contenedores",
+    "orchestration": "Aspire/Compose u orquestación local",
+    "iac": "Infraestructura declarativa",
+    "kubernetes": "Kubernetes",
+    "scientific": "Computación científica",
+    "low-level": "GPU y bajo nivel",
+    "delivery": "CI/CD, entornos, despliegues"
+  },
+  "implications": {
+    "kubernetes": [
+      "container",
+      "delivery"
+    ],
+    "orchestration": [
+      "container"
+    ],
+    "iac": [
+      "delivery"
+    ]
+  }
+}

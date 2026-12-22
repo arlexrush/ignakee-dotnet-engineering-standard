@@ -1,0 +1,754 @@
+{
+  "edition": "0.7.0-review",
+  "status": "REVIEW",
+  "source_sha256": "6af9b49d6d7064dfa584ed1ab0632fba2f6ddd01eb0b18e1bf1ae381a6c5e160",
+  "components": {
+    "core": "0.7.0-review",
+    "protocol": "0.7.0-review",
+    "conformance": "0.7.0-review",
+    "adapter_contract": "0.7.0-review"
+  },
+  "vendor_adapters_verified": [],
+  "aliases": {
+    "protocol/01-context.md": "protocol/policies/INES-ACP-002-context-acquisition.md",
+    "protocol/02-capabilities-permissions.md": "protocol/policies/INES-ACP-001-agent-permissions.md",
+    "protocol/04-incident-recovery.md": "protocol/policies/INES-REC-001-failure-recovery.md",
+    "protocol/08-engineering-agent-workflow.md": "protocol/03-execution.md",
+    "core/07-governance.md": "core/08-governance.md"
+  },
+  "documents": [
+    {
+      "path": "architecture.md",
+      "policy_id": "INES-STD-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": null,
+      "digest": "48d98f9554f689bb18a495cefeb21797a600d08a8a592874b7ca084b1c8cbe28"
+    },
+    {
+      "path": "core/01-principles.md",
+      "policy_id": "INES-CORE-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/01-principles.md",
+      "digest": "0bec652abc789352f36a5e11abec740f65ba296a8c6b6a83fc110328dc886710"
+    },
+    {
+      "path": "core/02-engineering-lifecycle.md",
+      "policy_id": "INES-LFC-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/02-engineering-lifecycle.md",
+      "digest": "e2d417ddb5fb4a44d3e80f5476a68109d0ad01ba44db2ac2be67b0967f73824a"
+    },
+    {
+      "path": "core/03-dotnet-architecture.md",
+      "policy_id": "INES-ARC-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "dotnet"
+      ],
+      "previous_path": "core/03-dotnet-architecture.md",
+      "digest": "6c97630ea3ef7ab2f2a34980130a695bddf4cc25933e6eab9e1c480feef9f4d4"
+    },
+    {
+      "path": "core/05-security-operations.md",
+      "policy_id": "INES-SEC-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/05-security-operations.md",
+      "digest": "f63b714235f0e7af2c99c1045daf916994240a6786696142eaf313ca11808423"
+    },
+    {
+      "path": "core/07-context-engineering.md",
+      "policy_id": "INES-CORE-CTX-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/07-context-engineering.md",
+      "digest": "24d1b582260944a89676a07a4db1338a9be6b0564da7e13942b986b8220a6c75"
+    },
+    {
+      "path": "core/08-governance.md",
+      "policy_id": "INES-GOV-004",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/07-governance.md",
+      "digest": "69aae7ba2818cb323a86a3135e92b5c26c0dd791089e2fbb3b97b907bdc7d718"
+    },
+    {
+      "path": "core/11-observability-telemetry.md",
+      "policy_id": "INES-OBS-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/11-observability-telemetry.md",
+      "digest": "88649472f6dd5433e4e43a5edc61f006d639c0b6f9f968730ca2a1f0fe9177d5"
+    },
+    {
+      "path": "core/12-audit-compliance.md",
+      "policy_id": "INES-AUD-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/12-audit-compliance.md",
+      "digest": "53b2eeaa671ffaf6747c0c293354af288ca0bdeaad019dc793a5fcb78ed8ad7e"
+    },
+    {
+      "path": "core/ai/INES-AI-001-model-router.md",
+      "policy_id": "INES-AI-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "ai"
+      ],
+      "previous_path": "core/ai/INES-AI-001-model-router.md",
+      "digest": "6db86a7c3f46da5a1b630de3b93ec155a6c65ed0d926a09eaa6afb16f58bfeb6"
+    },
+    {
+      "path": "core/ai/INES-AI-002-ai-services.md",
+      "policy_id": "INES-AI-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "ai"
+      ],
+      "previous_path": "core/ai/INES-AI-002-ai-services.md",
+      "digest": "901b15662d013d0ed5127d74cc7d37e9b4768f7280a58aa26e8278d186ba6dc2"
+    },
+    {
+      "path": "core/ai/INES-AI-003-ai-governance-evaluation.md",
+      "policy_id": "INES-AI-003",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "ai"
+      ],
+      "previous_path": "core/ai/INES-AI-003-ai-governance-evaluation.md",
+      "digest": "1c88d53616e0101d8117f4e30d9ad8e2aceba9089deae27af37079266827be58"
+    },
+    {
+      "path": "core/api/INES-API-001-api-design.md",
+      "policy_id": "INES-API-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "web-api"
+      ],
+      "previous_path": "core/api/INES-API-001-api-design.md",
+      "digest": "baf348e704e12d2a774271a5719c6c000ce1b1f953dcec0e05dddcb2d701e907"
+    },
+    {
+      "path": "core/api/INES-API-002-endpoint-governance.md",
+      "policy_id": "INES-API-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "web-api"
+      ],
+      "previous_path": "core/api/INES-API-002-endpoint-governance.md",
+      "digest": "d16a2cbb412a63179dc09a7622a60b8f5e2ae1075cc94d0dddab1a1f8924cd84"
+    },
+    {
+      "path": "core/api/INES-API-003-versioning-compatibility.md",
+      "policy_id": "INES-API-003",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "web-api"
+      ],
+      "previous_path": "core/api/INES-API-003-versioning-compatibility.md",
+      "digest": "2b17c0a2b9720de50d3cd78d4eef5f0495d328657ab0c8e005d9d3efbd9bac74"
+    },
+    {
+      "path": "core/api/INES-API-004-testing-documentation.md",
+      "policy_id": "INES-API-004",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "web-api"
+      ],
+      "previous_path": "core/api/INES-API-004-testing-documentation.md",
+      "digest": "c22aae596e246b60783504812837b5cd71e82b4210ed99d23f07caf4eafd61fb"
+    },
+    {
+      "path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "policy_id": "INES-ARC-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/architecture/INES-ARC-002-design-patterns.md",
+      "digest": "bdd02c3bf90a570190cc43221e0b4f260042de0b1140d388fac42988c73171e8"
+    },
+    {
+      "path": "core/architecture/INES-ARC-003-domain-and-application.md",
+      "policy_id": "INES-ARC-003",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/architecture/INES-ARC-003-domain-and-application.md",
+      "digest": "c3ad0adcab784d308d5fdc1c64afe2310ed55651ffe4b5a303a640b2c0c8590e"
+    },
+    {
+      "path": "core/data/INES-DAT-001-database-architecture.md",
+      "policy_id": "INES-DAT-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "data"
+      ],
+      "previous_path": "core/data/INES-DAT-001-database-architecture.md",
+      "digest": "a1f17973b26835dd71d97c82a4f757f67c0bd344c757b7151ed6acb4b3cb29e2"
+    },
+    {
+      "path": "core/data/INES-DAT-002-persistence-orm.md",
+      "policy_id": "INES-DAT-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "data"
+      ],
+      "previous_path": "core/data/INES-DAT-002-persistence-orm.md",
+      "digest": "0ea7f429878d2c7129372a87f815e3a0b72cf40b194b741125d733cca50bb40f"
+    },
+    {
+      "path": "core/delivery/INES-DEL-001-cicd.md",
+      "policy_id": "INES-DEL-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "delivery"
+      ],
+      "previous_path": "core/delivery/INES-DEL-001-cicd.md",
+      "digest": "09e5d17f09fa563e008dbb5da22b01abb468cb3d0c1e34f54277634a1bb568af"
+    },
+    {
+      "path": "core/delivery/INES-DEL-002-git-release-artifacts.md",
+      "policy_id": "INES-DEL-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "delivery"
+      ],
+      "previous_path": "core/delivery/INES-DEL-002-git-release-artifacts.md",
+      "digest": "f7de43a00d067a5234e2a8ce11f450ce54e052fec7cf1d9195e156fb53605db3"
+    },
+    {
+      "path": "core/dependencies/INES-DEP-001-governance.md",
+      "policy_id": "INES-DEP-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/dependencies/INES-DEP-001-governance.md",
+      "digest": "1620cc22f18f6fba3cc462003a7f89e0e95fd4805d419c5ea527ab090e33b653"
+    },
+    {
+      "path": "core/frontend/INES-CON-001-frontend-backend-contract.md",
+      "policy_id": "INES-CON-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "frontend"
+      ],
+      "previous_path": "core/frontend/INES-CON-001-frontend-backend-contract.md",
+      "digest": "3cd41c771a127aa812f57ee7be00fb2721c37ec9208ef8c74dcd67111bc95c7f"
+    },
+    {
+      "path": "core/frontend/INES-FE-001-frontend-architecture.md",
+      "policy_id": "INES-FE-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "frontend"
+      ],
+      "previous_path": "core/frontend/INES-FE-001-frontend-architecture.md",
+      "digest": "fc317e87f00156d428dad19ceaefd66fb98d0ffe3a5d05f75e7f2596360c6b05"
+    },
+    {
+      "path": "core/frontend/INES-UX-001-ux-accessibility.md",
+      "policy_id": "INES-UX-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "frontend"
+      ],
+      "previous_path": "core/frontend/INES-UX-001-ux-accessibility.md",
+      "digest": "4fa7af5c0b6824d4aa964986ac3d79e07045fd650f0c4f7baca74807cbe50807"
+    },
+    {
+      "path": "core/governance/INES-GOV-001-profiles.md",
+      "policy_id": "INES-GOV-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/governance/INES-GOV-001-profiles.md",
+      "digest": "7eeb5976569ffd434ad9f12bf95c3ea5c8ed7b5238e437bd33829e2d23f0aff4"
+    },
+    {
+      "path": "core/governance/INES-GOV-002-document-authority.md",
+      "policy_id": "INES-GOV-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/governance/INES-GOV-002-document-authority.md",
+      "digest": "880c19e17b01d0fb30f445ee8cbbac499ceb306fc402f4858fa0c2503ed619dc"
+    },
+    {
+      "path": "core/mcp/INES-MCP-001-clients-servers.md",
+      "policy_id": "INES-MCP-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "mcp-client",
+        "mcp-server"
+      ],
+      "previous_path": "core/mcp/INES-MCP-001-clients-servers.md",
+      "digest": "277b8a408287f855598200089665cb0c29196e63823ee3d3b604e8fc0d72bad4"
+    },
+    {
+      "path": "core/messaging/INES-MSG-001-brokers-and-events.md",
+      "policy_id": "INES-MSG-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "messaging"
+      ],
+      "previous_path": "core/messaging/INES-MSG-001-brokers-and-events.md",
+      "digest": "25798746673ea066e886bb8c9a856a247e55b64e795f2064313d57d370db3084"
+    },
+    {
+      "path": "core/messaging/INES-MSG-002-distributed-consistency.md",
+      "policy_id": "INES-MSG-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "messaging"
+      ],
+      "previous_path": "core/messaging/INES-MSG-002-distributed-consistency.md",
+      "digest": "a6f5044523a99789a21e2f2e52a41442de830a9a468d00e823ed59ad182b96c5"
+    },
+    {
+      "path": "core/planning/INES-PLN-001-solution-planning.md",
+      "policy_id": "INES-PLN-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/planning/INES-PLN-001-solution-planning.md",
+      "digest": "855abdc0dba84a7413dc082acb66d75ef0f6e0cee9549affdf99cf655e4a8b47"
+    },
+    {
+      "path": "core/planning/INES-PLN-002-backlog-and-traceability.md",
+      "policy_id": "INES-PLN-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/planning/INES-PLN-002-backlog-and-traceability.md",
+      "digest": "d216a461a4b4b9482195d99ef8beac261a17db32cef12f8897bda5607c4a6a3d"
+    },
+    {
+      "path": "core/planning/INES-PLN-003-scope-estimation-roadmap.md",
+      "policy_id": "INES-PLN-003",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/planning/INES-PLN-003-scope-estimation-roadmap.md",
+      "digest": "74510c2eaba642797fd3041e4158ab72958c9175df13dbef67b5fbfeaec1c2a2"
+    },
+    {
+      "path": "core/planning/INES-PLN-007-version-control-workflow.md",
+      "policy_id": "INES-PLN-007",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/planning/INES-PLN-007-version-control-workflow.md",
+      "digest": "601cd08e0338581fb4ae24ec97884a693513d9384a4be1548795c7a70b6c4972"
+    },
+    {
+      "path": "core/platform/INES-PLT-001-containerization.md",
+      "policy_id": "INES-PLT-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "container"
+      ],
+      "previous_path": "core/platform/INES-PLT-001-containerization.md",
+      "digest": "023a0f409bdeac6a5706c5f0764bd78cf870021a9863a0e903f7a4ca324fa70d"
+    },
+    {
+      "path": "core/platform/INES-PLT-002-orchestration-aspire-compose.md",
+      "policy_id": "INES-PLT-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "orchestration"
+      ],
+      "previous_path": "core/platform/INES-PLT-002-orchestration-aspire-compose.md",
+      "digest": "e72f1449a9ddcf52230127d1b2ae38365acc6463c79fb07cfe332579edb0d72c"
+    },
+    {
+      "path": "core/platform/INES-PLT-003-environments.md",
+      "policy_id": "INES-PLT-003",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "delivery"
+      ],
+      "previous_path": "core/platform/INES-PLT-003-environments.md",
+      "digest": "e0ee6b6afec04b5b7f29b9bf2cd0f9157e28ac998aac9f41538735274f95dbaf"
+    },
+    {
+      "path": "core/platform/INES-PLT-004-cloud-deployment.md",
+      "policy_id": "INES-PLT-004",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "delivery"
+      ],
+      "previous_path": "core/platform/INES-PLT-004-cloud-deployment.md",
+      "digest": "e3f2c7151f8543b7f1d6669b829ba956b08eaf50c2698639e6a219098bf324f9"
+    },
+    {
+      "path": "core/platform/INES-PLT-005-infrastructure-as-code.md",
+      "policy_id": "INES-PLT-005",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "iac"
+      ],
+      "previous_path": "core/platform/INES-PLT-005-infrastructure-as-code.md",
+      "digest": "8a4510c30c1ff5040f493e75a971d1b889d70b16543c3e4526d0877a51c5d61c"
+    },
+    {
+      "path": "core/platform/INES-PLT-006-kubernetes.md",
+      "policy_id": "INES-PLT-006",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "kubernetes"
+      ],
+      "previous_path": "core/platform/INES-PLT-006-kubernetes.md",
+      "digest": "df31e766c21d2eb787befd33c0951c39e7c87a113e71c88d25d12ba8b5583077"
+    },
+    {
+      "path": "core/quality/INES-QA-001-testing.md",
+      "policy_id": "INES-QA-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/quality/INES-QA-001-testing.md",
+      "digest": "a3ab201fead7b2030f74dcb34e3af9c443ac3216438f1c67be0a754ba62209d0"
+    },
+    {
+      "path": "core/security/INES-SEC-002-secrets.md",
+      "policy_id": "INES-SEC-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/security/INES-SEC-002-secrets.md",
+      "digest": "ebde0c7090155dd13eed8b6f699b8308a90d7f261fbd024307065cacbec0e6b9"
+    },
+    {
+      "path": "core/technology/INES-TEC-001-selection.md",
+      "policy_id": "INES-TEC-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": "core/technology/INES-TEC-001-selection.md",
+      "digest": "5c47bed2a11675a839a172a7c02ca1ae4373758d7b88f8e164ffea61bb917861"
+    },
+    {
+      "path": "core/technology/INES-TEC-002-low-level-gpu.md",
+      "policy_id": "INES-TEC-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "low-level"
+      ],
+      "previous_path": "core/technology/INES-TEC-002-low-level-gpu.md",
+      "digest": "990e1ccb2ecf75abb818de52f8361583f16f40724237336a0b5788649360be25"
+    },
+    {
+      "path": "core/technology/INES-TEC-003-scientific-computing.md",
+      "policy_id": "INES-TEC-003",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "scientific"
+      ],
+      "previous_path": "core/technology/INES-TEC-003-scientific-computing.md",
+      "digest": "d1b5bd54d2b5ef2b618a2ef311d2cd2951cc90b034534d0c33b2476b421838fd"
+    },
+    {
+      "path": "protocol/01-context.md",
+      "policy_id": "ALIAS-INES-ACP-002",
+      "version": "0.7.0-review",
+      "role": "informative",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/01-context.md",
+      "digest": "6317f396ceae13603bbcdb214849e0d0a4838820f41d018165914aca626ef4a3"
+    },
+    {
+      "path": "protocol/02-capabilities-permissions.md",
+      "policy_id": "ALIAS-INES-ACP-001",
+      "version": "0.7.0-review",
+      "role": "informative",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/02-capabilities-permissions.md",
+      "digest": "45c6fcad75ed6aacd06406ffae415077157f76e2d036abbb498fabd544a05ef1"
+    },
+    {
+      "path": "protocol/03-execution.md",
+      "policy_id": "INES-ACP-004",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/03-execution.md",
+      "digest": "c28e458281179182bb164ed5a308745b845f9fbf22ae2e0f7cd0aad1c4276d10"
+    },
+    {
+      "path": "protocol/04-incident-recovery.md",
+      "policy_id": "ALIAS-INES-REC-001",
+      "version": "0.7.0-review",
+      "role": "informative",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/04-incident-recovery.md",
+      "digest": "5fd58dde633f2d38dcf350854b7cd0ae2af8aff1dcd24b576c53ef34f50baa2d"
+    },
+    {
+      "path": "protocol/05-tool-use-and-reporting.md",
+      "policy_id": "INES-ACP-005",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/05-tool-use-and-reporting.md",
+      "digest": "ebb2e26e8d16da13a41470922297b5f2bbc97ce0490e6b926cfa5ca572636f6a"
+    },
+    {
+      "path": "protocol/07-telemetry-and-audit-contract.md",
+      "policy_id": "INES-ACP-006",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/07-telemetry-and-audit-contract.md",
+      "digest": "9ffefc1811b7fee60cf3bf06e0740d49c9244429e87939f3c22f9f837f1aca61"
+    },
+    {
+      "path": "protocol/08-engineering-agent-workflow.md",
+      "policy_id": "ALIAS-INES-ACP-004",
+      "version": "0.7.0-review",
+      "role": "informative",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/08-engineering-agent-workflow.md",
+      "digest": "2e0e16fd0b303d80119ad55978ebd4e125395700ef4d5c3e22d21e7b1433fd07"
+    },
+    {
+      "path": "protocol/09-contracts.md",
+      "policy_id": "INES-ACP-007",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/09-contracts.md",
+      "digest": "72b1f0a740a0c20a539f56b95846b90946c1180999148862ff8703296d1e4918"
+    },
+    {
+      "path": "protocol/10-policy-compliance-and-planning.md",
+      "policy_id": "INES-ACP-008",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/10-policy-compliance-and-planning.md",
+      "digest": "b6311b9551d5ec3c8a9cfa5cc71bcd9f0f12582410825435630a3c83bc94c163"
+    },
+    {
+      "path": "protocol/policies/INES-ACP-001-agent-permissions.md",
+      "policy_id": "INES-ACP-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/policies/INES-ACP-001-agent-permissions.md",
+      "digest": "799b5890b6caf36d595fb2e3035ba0ff126960fcb5433ec8e88febabe797f164"
+    },
+    {
+      "path": "protocol/policies/INES-ACP-002-context-acquisition.md",
+      "policy_id": "INES-ACP-002",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/policies/INES-ACP-002-context-acquisition.md",
+      "digest": "e552c8c6e08f664ccdde39ed591628e84fc5217be1e507278a15e95fb1d8cc18"
+    },
+    {
+      "path": "protocol/policies/INES-REC-001-failure-recovery.md",
+      "policy_id": "INES-REC-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": "protocol/policies/INES-REC-001-failure-recovery.md",
+      "digest": "43b0fd1f87503b916c03828f889c4a34e4afa68b6381b10168bb12646aba2b65"
+    },
+    {
+      "path": "core/governance/INES-GOV-003-cross-cutting.md",
+      "policy_id": "INES-GOV-003",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": null,
+      "digest": "c3da28ef7a73d1117b7e70736e98aa2f154a5042094bd0004029e284c812016c"
+    },
+    {
+      "path": "protocol/policies/INES-ACP-003-effective-authorization.md",
+      "policy_id": "INES-ACP-003",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": null,
+      "digest": "63082e0ed5561a31fd3ddb2fab50b9c90a99f7f055eb4f3dbf48a00bedddffcc"
+    },
+    {
+      "path": "conformance/INES-CNF-001-evaluation.md",
+      "policy_id": "INES-CNF-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "baseline"
+      ],
+      "previous_path": null,
+      "digest": "d4214a9719de883a216eb4c9f3c965ff1aa2efa30962bc4b4d3120221241f93f"
+    },
+    {
+      "path": "adapters/INES-ADP-001-contract.md",
+      "policy_id": "INES-ADP-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "agent"
+      ],
+      "previous_path": null,
+      "digest": "721e32255e5333621d2790197064becf88fa790db36f9959310d53d280644d3a"
+    }
+  ],
+  "compatibility": [
+    {
+      "component": "Core + Protocol + Conformance",
+      "version": "0.7.0-review",
+      "status": "DEFINED",
+      "evidence": "Contratos y especificación de esta edición"
+    },
+    {
+      "component": "Reference evaluator",
+      "version": "0.7.0-review",
+      "status": "LOCAL_TESTED",
+      "evidence": "tests/verification.txt (declared synthetic cases)"
+    },
+    {
+      "component": "Commercial platform adapters",
+      "version": "NOT_AVAILABLE",
+      "status": "NOT_VERIFIED",
+      "evidence": null
+    }
+  ],
+  "registry_digests": {
+    "controls.json": "ae8248e4827abe4ba9d55df78e22238b36de927f6b66d489d6797a7e9e1f5b34",
+    "profiles.json": "7fc4b4550c8a1b489b64d6d7ace519a4fd8060b3284174b81ba8c617a86c3ccf"
+  },
+  "schema_digests": {
+    "adapter-manifest.schema.json": "00997e4d0d0c053c07273d788344810408d7abdd7503d879e26c29b956fa1b6a",
+    "adoption.schema.json": "97f9ca34b0086ce1f923455607c0122b500d96d112fe8dbb7ba55ff0cb8c5af5",
+    "approval.schema.json": "e2348c5103660ac8a54e4a43070e1e248301eec8edede98ced2ae82a989fa275",
+    "assessment.schema.json": "676403dff4e51328ab5d2fec50a42dc531b8e5babe89f6bc8783b4f415143c8f",
+    "authorization-decision.schema.json": "0840ba964aeddabf8d4ddbe55868d184467fffa56a02d625549fe677adb5bad2",
+    "conformance-report.schema.json": "629b6053e5658497795386214db77b95f00ab33440c5a77ad11cdc130c9f2a25",
+    "context-brief.schema.json": "881acf846147e2271e0e64be98f8eb4a18d761ae21a24ce23cb3feb931741d52",
+    "control-registry.schema.json": "99c3240510e2f2e898c8ebf336d3390fbd2bcf5afd85b759bffdee1fc7c7643d",
+    "delivery-handoff.schema.json": "88e4e4519d89ebbcb8f8efb06d5e786697b833902979b6bf12133723876be076",
+    "evidence.schema.json": "b3ad5ef0594d3a09c9f8f70323f4c9b19367afdaaec995f5eeb8f39d98eeb767",
+    "gate-result.schema.json": "77d24149d72252db4dd6f830020ea9f549cb6d7cae7e2f442d8b0ccc1ea32cc7",
+    "incident.schema.json": "6b5cf68fbeb2fd3ef1a0ec3c467fd07460759bdfc82dbc86969befd06a63e442",
+    "task-request.schema.json": "1bac1edf722f17bc4db8b4ebffcf5c1b3fee8d38cbd56c292b401e6f77bc7372",
+    "telemetry.schema.json": "f61aa93bcc14a554ca76ba37def8a394b4bf81ac882aa089bceffcba5615b057",
+    "test-evidence.schema.json": "acf585afd7bfc95e2cb6a6ea1782eb4d412855187691b6ab864e3b1773dd1e7e"
+  },
+  "reference_evaluator": {
+    "revision": "0.7.0-review.net10.1",
+    "implementation": "C#",
+    "target_framework": "net10.0",
+    "language_version": "14.0",
+    "solution": "conformance/dotnet/INES.Conformance.slnx",
+    "test_framework": "xUnit",
+    "supersedes_manifest_sha256": "b3dd176eac10795da7e85adc3f3186ac34a49c4a19b6692b8d40492efe260c38"
+  }
+}

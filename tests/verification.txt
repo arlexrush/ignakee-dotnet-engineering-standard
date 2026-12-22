@@ -1,0 +1,85 @@
+INES 0.7.0-review.net10.1 | Verificación local 2026-12-22
+SDK: 10.0.100
+Microsoft.AspNetCore.App 10.0.0 [/tmp/ines-dotnet10/shared/Microsoft.AspNetCore.App]
+Microsoft.NETCore.App 10.0.0 [/tmp/ines-dotnet10/shared/Microsoft.NETCore.App]
+
+Manifiesto anterior: b3dd176eac10795da7e85adc3f3186ac34a49c4a19b6692b8d40492efe260c38
+Manifiesto actualizado: 6a20b45c25a0e72ab4148be56d7a47e71a9c37360c7e4e0a778eb26d036f5fdf  registry/manifest.json
+
+Pruebas previas al cambio de manifiesto (incluida comparación de los tres informes originales):
+  Passed INES.Conformance.Tests.ConformanceTests.ExamplesMatchExpectedReports(name: "noncompliant-synthetic", exitCode: 1) [304 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ExamplesMatchExpectedReports(name: "pending", exitCode: 1) [195 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ExamplesMatchExpectedReports(name: "compliant-synthetic", exitCode: 0) [291 ms]
+Test Run Successful.
+Total tests: 41
+     Passed: 41
+
+Restauración con dependencias bloqueadas:
+  Determining projects to restore...
+  Restored conformance/dotnet/tests/INES.Conformance.Tests/INES.Conformance.Tests.csproj (in 330 ms).
+  Restored conformance/dotnet/src/INES.Conformance.Cli/INES.Conformance.Cli.csproj (in 330 ms).
+  Restored conformance/dotnet/src/INES.Conformance/INES.Conformance.csproj (in 330 ms).
+
+Suite final, configuración Release:
+  INES.Conformance -> conformance/dotnet/src/INES.Conformance/bin/Release/net10.0/INES.Conformance.dll
+  INES.Conformance.Cli -> conformance/dotnet/src/INES.Conformance.Cli/bin/Release/net10.0/INES.Conformance.Cli.dll
+  INES.Conformance.Tests -> conformance/dotnet/tests/INES.Conformance.Tests/bin/Release/net10.0/INES.Conformance.Tests.dll
+Test run for conformance/dotnet/tests/INES.Conformance.Tests/bin/Release/net10.0/INES.Conformance.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.0)
+[xUnit.net 00:00:00.09]   Discovering: INES.Conformance.Tests
+[xUnit.net 00:00:00.17]   Discovered:  INES.Conformance.Tests
+[xUnit.net 00:00:00.21]   Starting:    INES.Conformance.Tests
+  Passed INES.Conformance.Tests.ConformanceTests.Independence [606 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.PartialScope [325 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.SelfApproval [234 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ExamplesMatchExpectedReports(name: "noncompliant-synthetic", exitCode: 1) [294 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ExamplesMatchExpectedReports(name: "pending", exitCode: 1) [196 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ExamplesMatchExpectedReports(name: "compliant-synthetic", exitCode: 0) [262 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.OmittedFinding [266 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.DuplicateEvidenceId [73 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.PendingStatus [250 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.UnknownControl [200 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.DuplicateJsonProperty [< 1 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.InvalidBaseline [192 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.MissingEvidence [357 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.RejectsChangedPackageAsset(folder: "schemas", name: "assessment.schema.json") [11 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.RejectsChangedPackageAsset(folder: "registry", name: "controls.json") [3 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ValidException [236 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.RejectsFalseHandoff [4 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.RegistryAndSourcesAreConsistent [176 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.SchemasConformToDraft202012 [109 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.WrongEnvironment [264 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.CriticalException [232 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.EvidenceFromFuture [206 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.RejectsMissingTimezone [46 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.NotRun [182 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.CliRejectsInvalidInvocation [< 1 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.WrongRevision [122 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.RejectsInvalidDate [35 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.FullStatus [138 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.CriticalFailure [135 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ExpiredException [156 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ScopeOfReportIsExplicit [142 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.ConflictingEvidence [133 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.DuplicateFinding [101 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.RevokedException [150 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.UnknownProfile [96 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.RejectsFalseAuthorization [1 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.UndisclosedProfile [128 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.MissingInventory [135 ms]
+[xUnit.net 00:00:06.80]   Finished:    INES.Conformance.Tests
+  Passed INES.Conformance.Tests.ConformanceTests.WrongEdition [39 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.CriticalEvidenceE1 [154 ms]
+  Passed INES.Conformance.Tests.ConformanceTests.EvidenceLimitations [128 ms]
+
+Test Run Successful.
+Total tests: 41
+     Passed: 41
+ Total time: 7.4063 Seconds
+CLI pending: exit=1, status=NOT_ASSESSED, exactitud JSON verificada
+CLI compliant-synthetic: exit=0, status=COMPLIANT, exactitud JSON verificada
+CLI noncompliant-synthetic: exit=1, status=NON_COMPLIANT, exactitud JSON verificada

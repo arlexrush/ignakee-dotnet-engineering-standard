@@ -1,0 +1,24 @@
+{
+  "edition": "0.7.0-review",
+  "project_id": "SYNTHETIC-DEMO",
+  "subject_ref": "task-demo",
+  "revision": "synthetic-rev-1",
+  "environment": "testing",
+  "risk_tier": "T1",
+  "actor_ref": "demo-executor",
+  "assessor_ref": "demo-reviewer",
+  "assessed_at": "2026-12-21T12:00:00Z",
+  "profiles_declared": [
+    "baseline",
+    "agent"
+  ],
+  "profiles_detected": [
+    "baseline",
+    "agent"
+  ],
+  "profile_inventory_ref": "synthetic-inventory",
+  "profile_inventory_reviewed": true,
+  "findings": [],
+  "evidence": [],
+  "exceptions": []
+}

@@ -1,0 +1,65 @@
+{
+  "edition": "0.7.0-review",
+  "project_id": "SYNTHETIC-IN-PROGRESS",
+  "subject_ref": "inventory-api-baseline",
+  "revision": "synthetic-progress-rev-1",
+  "environment": "testing",
+  "risk_tier": "T1",
+  "actor_ref": "demo-executor",
+  "assessor_ref": "demo-reviewer",
+  "assessed_at": "2026-12-21T12:00:00Z",
+  "profiles_declared": [
+    "baseline",
+    "dotnet",
+    "web-api",
+    "data",
+    "delivery"
+  ],
+  "profiles_detected": [
+    "baseline",
+    "dotnet",
+    "web-api",
+    "data",
+    "delivery"
+  ],
+  "profile_inventory_ref": "synthetic/progress/inventory",
+  "profile_inventory_reviewed": true,
+  "findings": [
+    {
+      "control_id": "INES-GOV-001-C801",
+      "result": "PASS",
+      "scope_covered": "FULL",
+      "evidence_refs": [
+        "INES-GOV-001-C801-review_record"
+      ],
+      "limitations": []
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "INES-GOV-001-C801-review_record",
+      "control_id": "INES-GOV-001-C801",
+      "project_id": "SYNTHETIC-IN-PROGRESS",
+      "subject_ref": "inventory-api-baseline",
+      "revision": "synthetic-progress-rev-1",
+      "environment": "testing",
+      "kind": "review_record",
+      "origin_ref": "synthetic/INES-GOV-001-C801-review_record",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "PASS",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    }
+  ],
+  "exceptions": []
+}

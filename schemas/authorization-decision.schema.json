@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ines:0.7:authorization-decision",
+  "type": "object",
+  "properties": {
+    "edition": {
+      "const": "0.7.0-review"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "actor_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resource_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tenant_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "risk_tier": {
+      "enum": [
+        "T0",
+        "T1",
+        "T2",
+        "T3"
+      ]
+    },
+    "policy_classification": {
+      "enum": [
+        "ALLOW",
+        "CONDITIONAL",
+        "HUMAN_APPROVAL",
+        "DENY"
+      ]
+    },
+    "technical_permission": {
+      "enum": [
+        "ALLOW",
+        "DENY",
+        "UNKNOWN"
+      ]
+    },
+    "conditions_met": {
+      "type": "boolean"
+    },
+    "approval_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "approval_verified": {
+      "type": "boolean"
+    },
+    "decision": {
+      "enum": [
+        "ALLOW",
+        "DENY"
+      ]
+    },
+    "decided_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "edition",
+    "project_id",
+    "subject_ref",
+    "revision",
+    "environment",
+    "task_id",
+    "decision_id",
+    "action_id",
+    "actor_ref",
+    "action",
+    "resource_ref",
+    "tenant_ref",
+    "risk_tier",
+    "policy_classification",
+    "technical_permission",
+    "conditions_met",
+    "approval_ref",
+    "approval_verified",
+    "decision",
+    "decided_at",
+    "expires_at",
+    "reason",
+    "evidence_refs"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "decision": {
+            "const": "ALLOW"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "technical_permission": {
+            "const": "ALLOW"
+          },
+          "conditions_met": {
+            "const": true
+          },
+          "policy_classification": {
+            "enum": [
+              "ALLOW",
+              "CONDITIONAL",
+              "HUMAN_APPROVAL"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "decision": {
+            "const": "ALLOW"
+          },
+          "policy_classification": {
+            "const": "HUMAN_APPROVAL"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "approval_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "approval_verified": {
+            "const": true
+          }
+        }
+      }
+    }
+  ]
+}

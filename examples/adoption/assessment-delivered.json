@@ -1,0 +1,90 @@
+{
+  "edition": "0.7.0-review",
+  "project_id": "SYNTHETIC-DELIVERED",
+  "subject_ref": "inventory-api-delivered-version",
+  "revision": "synthetic-delivered-rev-1",
+  "environment": "isolated-audit",
+  "risk_tier": "T2",
+  "actor_ref": "demo-executor",
+  "assessor_ref": "demo-reviewer",
+  "assessed_at": "2026-12-21T12:00:00Z",
+  "profiles_declared": [
+    "baseline",
+    "dotnet",
+    "web-api",
+    "data",
+    "delivery"
+  ],
+  "profiles_detected": [
+    "baseline",
+    "dotnet",
+    "web-api",
+    "data",
+    "delivery"
+  ],
+  "profile_inventory_ref": "synthetic/delivered/inventory",
+  "profile_inventory_reviewed": true,
+  "findings": [
+    {
+      "control_id": "INES-SEC-001-C801",
+      "result": "FAIL",
+      "scope_covered": "FULL",
+      "evidence_refs": [
+        "INES-SEC-001-C801-review_record",
+        "INES-SEC-001-C801-test_result"
+      ],
+      "limitations": []
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "INES-SEC-001-C801-review_record",
+      "control_id": "INES-SEC-001-C801",
+      "project_id": "SYNTHETIC-DELIVERED",
+      "subject_ref": "inventory-api-delivered-version",
+      "revision": "synthetic-delivered-rev-1",
+      "environment": "isolated-audit",
+      "kind": "review_record",
+      "origin_ref": "synthetic/INES-SEC-001-C801-review_record",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "FAIL",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    },
+    {
+      "evidence_id": "INES-SEC-001-C801-test_result",
+      "control_id": "INES-SEC-001-C801",
+      "project_id": "SYNTHETIC-DELIVERED",
+      "subject_ref": "inventory-api-delivered-version",
+      "revision": "synthetic-delivered-rev-1",
+      "environment": "isolated-audit",
+      "kind": "test_result",
+      "origin_ref": "synthetic/INES-SEC-001-C801-test_result",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "FAIL",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    }
+  ],
+  "exceptions": []
+}

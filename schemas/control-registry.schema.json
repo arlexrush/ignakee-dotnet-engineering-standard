@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ines:0.7:control-registry",
+  "type": "object",
+  "properties": {
+    "edition": {
+      "const": "0.7.0-review"
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "control_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "policy_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "obligation": {
+            "enum": [
+              "MUST",
+              "SHOULD"
+            ]
+          },
+          "profiles_any": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "severity": {
+            "enum": [
+              "CRITICAL",
+              "HIGH",
+              "MEDIUM",
+              "LOW"
+            ]
+          },
+          "exception_allowed": {
+            "type": "boolean"
+          },
+          "method": {
+            "enum": [
+              "manual_review",
+              "automated",
+              "mixed"
+            ]
+          },
+          "evidence_required": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "review_record",
+                "test_result",
+                "approval_record",
+                "deployment_record",
+                "incident_record",
+                "decision_record",
+                "other"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "acceptance": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "control_id",
+          "policy_id",
+          "source_path",
+          "requirement",
+          "obligation",
+          "profiles_any",
+          "severity",
+          "exception_allowed",
+          "method",
+          "evidence_required",
+          "acceptance"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "edition",
+    "controls"
+  ],
+  "additionalProperties": false
+}

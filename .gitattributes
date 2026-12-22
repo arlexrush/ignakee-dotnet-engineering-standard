@@ -1,0 +1,3 @@
+# The manifest hashes are SHA-256 hashes of the distributed bytes.
+# Preserve line endings for policies, registry, schemas and historic source.
+* -text

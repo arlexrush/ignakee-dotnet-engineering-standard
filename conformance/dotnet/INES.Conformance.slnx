@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/INES.Conformance.Cli/INES.Conformance.Cli.csproj" />
+    <Project Path="src/INES.Conformance/INES.Conformance.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/INES.Conformance.Tests/INES.Conformance.Tests.csproj" />
+  </Folder>
+</Solution>
