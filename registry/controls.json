@@ -3502,6 +3502,160 @@
         "review_record"
       ],
       "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula; ninguna obligación omitida, y no aplicabilidad justificada y aprobada. Las recomendaciones se distinguen de obligaciones."
+    },
+    {
+      "control_id": "INES-DOT-001-C001",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "Analizadores .NET activos y warnings como errores en Release; ninguna supresión global sin justificación registrada.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "MEDIUM",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "test_result"
+      ],
+      "acceptance": "Job de CI en Release verde con analizadores; supresiones enumeradas y justificadas."
+    },
+    {
+      "control_id": "INES-DOT-001-C002",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "Nullable reference types habilitado en todo proyecto nuevo; en proyectos iniciados, plan de activación por proyecto.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "MEDIUM",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "test_result"
+      ],
+      "acceptance": "Compilación Release sin avisos de nulabilidad o plan de activación registrado por proyecto."
+    },
+    {
+      "control_id": "INES-DOT-001-C003",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "Límites de arquitectura verificables con tests de arquitectura o reglas de analizador; dependencias entre módulos solo por contratos.",
+      "obligation": "SHOULD",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "MEDIUM",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "test_result"
+      ],
+      "acceptance": "Tests de arquitectura en CI o desviación justificada."
+    },
+    {
+      "control_id": "INES-DOT-001-C004",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "Migraciones EF Core revisadas, reversibles o expand-contract; nunca migración destructiva sin copia y plan de reversión probado.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "test_result",
+        "review_record"
+      ],
+      "acceptance": "Revisión de migración registrada y job de CI que aplica migraciones sobre base efímera."
+    },
+    {
+      "control_id": "INES-DOT-001-C005",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "Secretos y configuración sensible fuera del repositorio, con escaneo de secretos en CI.",
+      "obligation": "MUST",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "HIGH",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "test_result"
+      ],
+      "acceptance": "Escaneo de secretos en CI verde y configuración por entorno sin valores sensibles versionados."
+    },
+    {
+      "control_id": "INES-DOT-001-C006",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "Tests deterministas sin dependencia de reloj, red ni orden; datos sintéticos; suite en CI en cada PR.",
+      "obligation": "SHOULD",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "MEDIUM",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "test_result"
+      ],
+      "acceptance": "Suite ejecutada en CI con resultado registrado; fallos intermitentes tratados como defecto."
+    },
+    {
+      "control_id": "INES-DOT-001-C007",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "SDK fijado en global.json y dependencias bloqueadas con restauración en modo bloqueado en CI.",
+      "obligation": "SHOULD",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "LOW",
+      "exception_allowed": true,
+      "method": "mixed",
+      "evidence_required": [
+        "test_result"
+      ],
+      "acceptance": "global.json presente y restauración --locked-mode verde en CI."
+    },
+    {
+      "control_id": "INES-DOT-001-C008",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "Async correcto: CancellationToken propagado en E/S, sin sync-over-async en rutas de petición.",
+      "obligation": "SHOULD",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "LOW",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Revisión de código registrada sobre rutas de petición nuevas o modificadas."
+    },
+    {
+      "control_id": "INES-DOT-001-C900",
+      "policy_id": "INES-DOT-001",
+      "source_path": "core/dotnet/INES-DOT-001.md",
+      "requirement": "Revisión integral de todas las cláusulas normativas de la política.",
+      "obligation": "SHOULD",
+      "profiles_any": [
+        "dotnet"
+      ],
+      "severity": "MEDIUM",
+      "exception_allowed": true,
+      "method": "manual_review",
+      "evidence_required": [
+        "review_record"
+      ],
+      "acceptance": "Lista de cláusulas con resultado y evidencia por cláusula."
     }
   ]
 }

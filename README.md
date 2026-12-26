@@ -6,7 +6,7 @@ Propuesta de evolución de INES 0.6.0-review, preparada para revisión del mante
 
 Implementación de referencia: 0.7.0-review.net10.1, C# 14 sobre .NET 10. Se mantiene la edición normativa y se versiona la implementación de forma independiente.
 
-INES organiza las obligaciones de ingeniería del software y el trabajo humano o asistido por agentes: requisitos, arquitectura, permisos efectivos, ejecución, pruebas, evidencias, entrega y operación. El catálogo registra 199 controles y los 15 esquemas JSON definen contratos de integración. El evaluador determina el estado de conformidad de declaraciones estructuradas, pero no inspecciona el producto automáticamente ni sustituye los gates.
+INES organiza las obligaciones de ingeniería del software y el trabajo humano o asistido por agentes: requisitos, arquitectura, permisos efectivos, ejecución, pruebas, evidencias, entrega y operación. El catálogo registra 208 controles y los 15 esquemas JSON definen contratos de integración. El evaluador determina el estado de conformidad de declaraciones estructuradas, pero no inspecciona el producto automáticamente ni sustituye los gates.
 
 ## Cómo aplicar INES a tu proyecto
 
@@ -62,6 +62,14 @@ dotnet run --project conformance/dotnet/src/INES.Conformance.Cli -c Release --no
 
 La salida estándar contiene un informe JSON. Los códigos de salida se conservan: 0 si los controles obligatorios están conformes, 1 si la evaluación es válida pero no conforme o pendiente y 2 ante datos inválidos. El ejemplo pendiente deliberadamente devuelve 1. Los errores se escriben en la salida de error sin repetir evidencias sensibles. Las excepciones aceptadas no convierten una evaluación parcial en COMPLIANT.
 
+Importación de evidencia real de CI: el subcomando `import-ci` convierte resultados de jobs de GitHub Actions en registros de evidencia y findings conformes al esquema de assessment, con mapeo control→job declarado por el evaluador:
+
+```sh
+dotnet run --project conformance/dotnet/src/INES.Conformance.Cli -c Release --no-restore -- import-ci jobs.json mapping.json context.json
+```
+
+`jobs.json` es la respuesta de listar jobs de una ejecución de Actions; `mapping.json` asocia cada control con el nombre de su job; `context.json` declara proyecto, revisión, actores y si origen e independencia fueron realmente verificados. Éxito es PASS, fallo es FAIL, job omitido/cancelado/ausente es NOT_RUN, y el nivel E2 solo se asigna con origen e independencia verificados y actores distintos. Nunca se inventa un resultado.
+
 El evaluador utiliza `System.Text.Json`, JsonSchema.Net para los contratos 2020-12 y validación complementaria de fechas de calendario mediante `DateTimeOffset`. Para interoperabilidad, usar fechas ISO 8601 con zona horaria explícita, preferentemente UTC con Z, dentro del rango de DateTimeOffset. El evaluador contrasta los hashes de los registros y esquemas con el manifiesto local. Esto verifica consistencia del paquete, no su autenticidad criptográfica.
 
 ## Integración
@@ -74,4 +82,4 @@ No hay adaptadores de producto homologados. La matriz de compatibilidad distingu
 
 El flujo de GitHub Actions restaura dependencias bloqueadas, compila y ejecuta la suite de referencia. Los resultados de la automatización no prueban conformidad de aplicaciones externas. La verificación original de la migración a .NET registró 41 pruebas aprobadas; la edición del repositorio incorpora tres escenarios adicionales, para una suite de 44 casos.
 
-Consulta [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) y [CHANGELOG.md](CHANGELOG.md). La propuesta conserva el estado de revisión. La aprobación de una licencia pública de reutilización corresponde al propietario.
+Consulta [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) y [CHANGELOG.md](CHANGELOG.md). La propuesta conserva el estado de revisión. Licencia propietaria exclusiva del titular: ver [LICENSE](LICENSE); la visibilidad pública no concede derechos de uso a terceros.

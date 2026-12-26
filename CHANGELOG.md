@@ -37,3 +37,10 @@ Revisión de los cambios normativos por mantenedor, pilotos en proyectos reales,
 
 - Calibración del catálogo: MUST 199→56, HIGH 193→28, manual_review 191→85, baseline obligatorio 56→15. Reglas en docs/CALIBRACION-CATALOGO.md; digest del registro actualizado.
 - Kits de adopción para repo nuevo e iniciado, plantilla de CI de evidencia y Directory.Build.props .NET con analizadores.
+
+## Corrección 0.8 — evidencia CI, perfil dotnet y licencia (2026-12-26)
+
+- Importador de evidencia real de GitHub Actions (`import-ci`): jobs a registros de evidencia E0-E2 según origen/independencia verificados; skipped/cancelled/ausente = NOT_RUN, fallo = FAIL, sin resultados inventados. Tests xUnit nuevos.
+- Perfil dotnet con controles reales INES-DOT-001-C001..C008 y C900 (208 controles, 63 documentos); manifiesto y ejemplos sintéticos actualizados y coherentes.
+- Plantilla ejecutable de verificación de adaptadores ADP-T01..T14; adaptadores verificados: 0, sin homologación declarada.
+- Licencia propietaria exclusiva del titular (LICENSE). Ratificación y piloto medido quedan como decisiones del mantenedor en docs/DECISIONES-PENDIENTES.md, sin simular.

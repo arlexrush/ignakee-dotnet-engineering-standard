@@ -6,8 +6,8 @@
   "environment": "testing",
   "assessor_ref": "demo-reviewer",
   "assessed_at": "2026-12-21T12:00:00Z",
-  "catalog_digest": "ae8248e4827abe4ba9d55df78e22238b36de927f6b66d489d6797a7e9e1f5b34",
-  "manifest_digest": "6a20b45c25a0e72ab4148be56d7a47e71a9c37360c7e4e0a778eb26d036f5fdf",
+  "catalog_digest": "cba0e7779fd9e7141c49b9aad67694f919c67e334d5e542c9b60de1452c8725b",
+  "manifest_digest": "12197790975f22e17709539da93169d5ff9e5e6dd5ecfd2af0970307f68ad9ff",
   "profiles_effective": [
     "agent",
     "baseline"
@@ -1602,6 +1602,78 @@
     },
     {
       "control_id": "INES-UX-001-C900",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C001",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C002",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C003",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C004",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C005",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C006",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C007",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C008",
+      "status": "NOT_APPLICABLE",
+      "reasons": [
+        "No active profile"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "control_id": "INES-DOT-001-C900",
       "status": "NOT_APPLICABLE",
       "reasons": [
         "No active profile"
