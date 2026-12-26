@@ -1,0 +1,2 @@
+# INES en este repositorio
+Leer INES_ADOPTION.md, ADR, requisitos, código y tests antes de modificar. Aplicar Context/Permission/Planning Gates y políticas Core/Protocol adoptadas localmente. No acceder a secretos ni producción, no autoaprobar/merge. Verificar pruebas y reportar PASS/FAIL/NOT_RUN/INCONCLUSIVE, estado de trabajo y handoff. Si no se encuentran políticas, declarar ausencia; el repositorio central no se carga automáticamente.
