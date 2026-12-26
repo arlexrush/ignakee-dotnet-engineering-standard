@@ -699,6 +699,17 @@
       ],
       "previous_path": null,
       "digest": "721e32255e5333621d2790197064becf88fa790db36f9959310d53d280644d3a"
+    },
+    {
+      "path": "core/dotnet/INES-DOT-001.md",
+      "policy_id": "INES-DOT-001",
+      "version": "0.7.0-review",
+      "role": "normative_proposal",
+      "profiles": [
+        "dotnet"
+      ],
+      "previous_path": null,
+      "digest": "3f4d08a3f01c491258703edfa49713696a0ddbf49f00575be5fcedb4e5f3175b"
     }
   ],
   "compatibility": [
@@ -722,7 +733,7 @@
     }
   ],
   "registry_digests": {
-    "controls.json": "ae8248e4827abe4ba9d55df78e22238b36de927f6b66d489d6797a7e9e1f5b34",
+    "controls.json": "cba0e7779fd9e7141c49b9aad67694f919c67e334d5e542c9b60de1452c8725b",
     "profiles.json": "7fc4b4550c8a1b489b64d6d7ace519a4fd8060b3284174b81ba8c617a86c3ccf"
   },
   "schema_digests": {

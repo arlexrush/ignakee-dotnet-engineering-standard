@@ -10,4 +10,4 @@ Este repositorio contiene una propuesta de estándar y su implementación de ref
 
 El registro de obligaciones, los esquemas JSON y las políticas se mantienen como contratos independientes de cualquier implementación. La referencia C# debe conservar su semántica y códigos de salida si el cambio no modifica la versión de contrato.
 
-No hay declaración de licencia de redistribución general en esta propuesta. La visibilidad pública del repositorio no implica una licencia abierta. El propietario debe aprobar una licencia explícita antes de declarar permisos de reutilización más allá de los autorizados.
+Licencia propietaria exclusiva del titular (ver LICENSE): todos los derechos reservados, sin concesión de uso, copia, modificación ni distribución a terceros salvo autorización escrita expresa. La visibilidad pública del repositorio no implica licencia abierta.

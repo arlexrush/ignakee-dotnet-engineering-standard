@@ -180,7 +180,8 @@
       "result": "PASS",
       "scope_covered": "FULL",
       "evidence_refs": [
-        "INES-ARC-002-C004-review_record"
+        "INES-ARC-002-C004-review_record",
+        "INES-ARC-002-C004-test_result"
       ],
       "limitations": []
     },
@@ -479,7 +480,8 @@
       "result": "PASS",
       "scope_covered": "FULL",
       "evidence_refs": [
-        "INES-QA-001-C201-review_record"
+        "INES-QA-001-C201-review_record",
+        "INES-QA-001-C201-test_result"
       ],
       "limitations": []
     },
@@ -488,7 +490,8 @@
       "result": "PASS",
       "scope_covered": "FULL",
       "evidence_refs": [
-        "INES-QA-001-C202-review_record"
+        "INES-QA-001-C202-review_record",
+        "INES-QA-001-C202-test_result"
       ],
       "limitations": []
     },
@@ -544,7 +547,8 @@
       "result": "PASS",
       "scope_covered": "FULL",
       "evidence_refs": [
-        "INES-SEC-002-C001-review_record"
+        "INES-SEC-002-C001-review_record",
+        "INES-SEC-002-C001-test_result"
       ],
       "limitations": []
     },
@@ -553,7 +557,8 @@
       "result": "PASS",
       "scope_covered": "FULL",
       "evidence_refs": [
-        "INES-SEC-002-C002-review_record"
+        "INES-SEC-002-C002-review_record",
+        "INES-SEC-002-C002-test_result"
       ],
       "limitations": []
     },
@@ -562,7 +567,8 @@
       "result": "PASS",
       "scope_covered": "FULL",
       "evidence_refs": [
-        "INES-SEC-002-C003-review_record"
+        "INES-SEC-002-C003-review_record",
+        "INES-SEC-002-C003-test_result"
       ],
       "limitations": []
     },
@@ -571,7 +577,8 @@
       "result": "PASS",
       "scope_covered": "FULL",
       "evidence_refs": [
-        "INES-SEC-002-C004-review_record"
+        "INES-SEC-002-C004-review_record",
+        "INES-SEC-002-C004-test_result"
       ],
       "limitations": []
     },
@@ -2582,6 +2589,174 @@
       "environment": "testing",
       "kind": "review_record",
       "origin_ref": "synthetic/INES-TEC-001-C900-review_record",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "PASS",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    },
+    {
+      "evidence_id": "INES-ARC-002-C004-test_result",
+      "control_id": "INES-ARC-002-C004",
+      "project_id": "SYNTHETIC-DEMO",
+      "subject_ref": "task-demo",
+      "revision": "synthetic-rev-1",
+      "environment": "testing",
+      "kind": "test_result",
+      "origin_ref": "synthetic/INES-ARC-002-C004-test_result",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "PASS",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    },
+    {
+      "evidence_id": "INES-QA-001-C201-test_result",
+      "control_id": "INES-QA-001-C201",
+      "project_id": "SYNTHETIC-DEMO",
+      "subject_ref": "task-demo",
+      "revision": "synthetic-rev-1",
+      "environment": "testing",
+      "kind": "test_result",
+      "origin_ref": "synthetic/INES-QA-001-C201-test_result",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "PASS",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    },
+    {
+      "evidence_id": "INES-QA-001-C202-test_result",
+      "control_id": "INES-QA-001-C202",
+      "project_id": "SYNTHETIC-DEMO",
+      "subject_ref": "task-demo",
+      "revision": "synthetic-rev-1",
+      "environment": "testing",
+      "kind": "test_result",
+      "origin_ref": "synthetic/INES-QA-001-C202-test_result",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "PASS",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    },
+    {
+      "evidence_id": "INES-SEC-002-C001-test_result",
+      "control_id": "INES-SEC-002-C001",
+      "project_id": "SYNTHETIC-DEMO",
+      "subject_ref": "task-demo",
+      "revision": "synthetic-rev-1",
+      "environment": "testing",
+      "kind": "test_result",
+      "origin_ref": "synthetic/INES-SEC-002-C001-test_result",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "PASS",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    },
+    {
+      "evidence_id": "INES-SEC-002-C002-test_result",
+      "control_id": "INES-SEC-002-C002",
+      "project_id": "SYNTHETIC-DEMO",
+      "subject_ref": "task-demo",
+      "revision": "synthetic-rev-1",
+      "environment": "testing",
+      "kind": "test_result",
+      "origin_ref": "synthetic/INES-SEC-002-C002-test_result",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "PASS",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    },
+    {
+      "evidence_id": "INES-SEC-002-C003-test_result",
+      "control_id": "INES-SEC-002-C003",
+      "project_id": "SYNTHETIC-DEMO",
+      "subject_ref": "task-demo",
+      "revision": "synthetic-rev-1",
+      "environment": "testing",
+      "kind": "test_result",
+      "origin_ref": "synthetic/INES-SEC-002-C003-test_result",
+      "source_system": "synthetic-ci",
+      "recorded_at": "2026-12-21T10:00:00Z",
+      "inspected_at": "2026-12-21T11:00:00Z",
+      "actor_ref": "demo-ci",
+      "inspector_ref": "demo-reviewer",
+      "level": "E2",
+      "origin_checked": true,
+      "independence_checked": true,
+      "integrity_checked": false,
+      "result": "PASS",
+      "classification": "internal",
+      "retention_policy_ref": "demo-retention",
+      "limitations": [],
+      "content_digest": null
+    },
+    {
+      "evidence_id": "INES-SEC-002-C004-test_result",
+      "control_id": "INES-SEC-002-C004",
+      "project_id": "SYNTHETIC-DEMO",
+      "subject_ref": "task-demo",
+      "revision": "synthetic-rev-1",
+      "environment": "testing",
+      "kind": "test_result",
+      "origin_ref": "synthetic/INES-SEC-002-C004-test_result",
       "source_system": "synthetic-ci",
       "recorded_at": "2026-12-21T10:00:00Z",
       "inspected_at": "2026-12-21T11:00:00Z",

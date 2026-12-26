@@ -79,8 +79,8 @@ public sealed class ConformanceTests
         Store.Validate("control-registry", r);
         var controls = r.GetProperty("controls").EnumerateArray().ToArray();
         var documents = m.GetProperty("documents").EnumerateArray().ToArray();
-        Assert.Equal(199, controls.Length);
-        Assert.Equal(62, documents.Length);
+        Assert.Equal(208, controls.Length);
+        Assert.Equal(63, documents.Length);
         Assert.Equal(controls.Length, controls.Select(c => c.GetProperty("control_id").GetString()).Distinct().Count());
         Assert.Equal(documents.Length, documents.Select(d => d.GetProperty("policy_id").GetString()).Distinct().Count());
         foreach (var d in documents)
@@ -100,7 +100,7 @@ public sealed class ConformanceTests
 
     [Fact] public void PendingStatus() => Assert.Equal("NOT_ASSESSED", Evaluate(Pending()).Status);
     [Fact] public void FullStatus() { var r = Evaluate(Full()); Assert.Equal("COMPLIANT",r.Status); Assert.True(r.DocumentaryEligible); }
-    [Fact] public void OmittedFinding() { var a=Full(); Arr(a,"findings").RemoveAt(Arr(a,"findings").Count-1); Assert.Equal("PARTIALLY_COMPLIANT",Evaluate(a).Status); }
+    [Fact] public void OmittedFinding() { var a=Full(); var f=Arr(a,"findings").Single(x=>(string?)x!["control_id"]==Governance); Arr(a,"findings").Remove(f); Assert.Equal("PARTIALLY_COMPLIANT",Evaluate(a).Status); }
     [Fact] public void MissingEvidence() { var a=Full(); var id=Str(Item(a,"evidence"),"control_id"); Arr(a,"evidence").RemoveAt(0); Assert.Equal("NOT_ASSESSED",Control(Evaluate(a),id).Status); }
     [Fact] public void WrongEnvironment() { var a=Full(); var e=Item(a,"evidence"); e["environment"]="production"; Assert.Equal("NOT_ASSESSED",Control(Evaluate(a),Str(e,"control_id")).Status); }
     [Fact] public void MissingInventory() { var a=Full(); a["profile_inventory_reviewed"]=false; Assert.Equal("NOT_ASSESSED",Evaluate(a).Status); }
