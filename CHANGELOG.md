@@ -32,3 +32,8 @@ Revisión de los cambios normativos por mantenedor, pilotos en proyectos reales,
 - Rechazar propiedades JSON duplicadas y fechas inválidas; integrar comprobación de calendario con zona horaria explícita.
 - Verificar equivalencia de los tres informes sintéticos previos y actualizar la referencia al manifiesto de implementación.
 - Retirar el ejecutable anterior, la suite anterior y sus requisitos de instalación del paquete técnico.
+
+## Corrección 0.8 (2026-12-26)
+
+- Calibración del catálogo: MUST 199→56, HIGH 193→28, manual_review 191→85, baseline obligatorio 56→15. Reglas en docs/CALIBRACION-CATALOGO.md; digest del registro actualizado.
+- Kits de adopción para repo nuevo e iniciado, plantilla de CI de evidencia y Directory.Build.props .NET con analizadores.
