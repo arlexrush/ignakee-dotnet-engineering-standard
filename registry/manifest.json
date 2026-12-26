@@ -722,7 +722,7 @@
     }
   ],
   "registry_digests": {
-    "controls.json": "ae8248e4827abe4ba9d55df78e22238b36de927f6b66d489d6797a7e9e1f5b34",
+    "controls.json": "5cffd33778c021058411008f24ebac9945ac4950b7f6ac76cffecf4b99a567ee",
     "profiles.json": "7fc4b4550c8a1b489b64d6d7ace519a4fd8060b3284174b81ba8c617a86c3ccf"
   },
   "schema_digests": {
